@@ -14,7 +14,7 @@
     "overUnderTolerance": 50,
     "currentPhase": "Foundation",
     "timezone": "America/New_York",
-    "lastUpdated": "2026-11-27T23:54:05-05:00",
+    "lastUpdated": "2026-11-28T09:39:05-05:00",
     "sources": [
       "Garmin",
       "MyFitnessPal",
@@ -3228,13 +3228,13 @@
       "plannedSession": "Bike 90 min easy",
       "plannedMinutes": 90,
       "plannedSport": "Bike",
-      "garminActivity": null,
-      "garminMinutes": null,
-      "garminDistance": null,
-      "garminPace": null,
-      "workoutStatus": "Planned",
-      "workoutCompletionPct": null,
-      "plannedCalories": null,
+      "garminActivity": "Indoor Cycling",
+      "garminMinutes": 90.5,
+      "garminDistance": 25.55,
+      "garminPace": "16.9 mph",
+      "workoutStatus": "Completed",
+      "workoutCompletionPct": 101,
+      "plannedCalories": 3010,
       "mfpCalories": null,
       "calorieDelta": null,
       "overUnder": null,
@@ -3242,8 +3242,25 @@
       "carbs": null,
       "fat": null,
       "nutritionNotes": "Foundation week 11 (Thanksgiving step-back)",
-      "workoutNotes": "6:30 AM ET \u00b7 Foundation week 11 long ride (step-back) \u2014 easy-moderate; water; fuel OK over ~75 min.",
-      "sessions": []
+      "workoutNotes": "Indoor Rouvy (IM Texas) on the Wahoo/Kickr; 8:02 AM ET; 1:30:31 / 25.55 mi @ 16.9 mph; avg/max HR 114/127; 92 W avg, 94 W NP (Rouvy); cadence not recorded; 650 cal. Foundation week 11 step-back long ride (planned 90 min easy). 101% of 90. vs Nov 21 same IM Texas long 2:00:07 / 35.83 mi @ 17.9 mph, 92 W, HR 120/139, 869 cal: 29:36 shorter, \u221210.28 mi, \u22121.0 mph (Rouvy virtual-course speed), same 92 W, avg HR \u22126, max \u221212, \u2212219 cal \u2014 same power, easier HR on the step-back duration. vs Nov 7 Rouvy long 1:50:18 / 32.46 mi @ 17.7 mph, 95 W, HR 122/144, 813 cal: 19:47 shorter, \u22126.91 mi, \u22123 W same source, avg HR \u22128, max \u221217, \u2212163 cal. vs Nov 25 midweek IM Texas 0:50:07 / 15.72 mi @ 18.8 mph, 103 W, HR 115/133, 394 cal: +40:24, +9.83 mi, \u221211 W, avg HR \u22121, max \u22126 \u2014 nearly the same easy HR for a much longer ride. vs Nov 19 same course 1:00:04 / 19.18 mi @ 19.2 mph, 107 W, HR 123/145, 489 cal: +30:27, \u221215 W, avg HR \u22129, max \u221218. vs Nov 11 60-min Rouvy 1:00:20, 105 W / 106 W NP, HR 122/172, 481 cal: +30:11, \u221213 W (NP 94 vs 106), avg HR \u22128. vs Nov 14 gym-bike 110 (HR 105/125, 506 cal): 20 min shorter, avg HR +9; power not compared (no power on the gym bike). vs Oct 17 prior 90-min indoor 90 min / 18.02 mi @ 12.0 mph: same planned duration; speed and power not compared (pre-Rouvy source). Cadence was not recorded, so no cadence comparison. A controlled, easy step-back long ride; no fatigue flag after yesterday\u2019s run + swim.",
+      "sessions": [
+        {
+          "sport": "Bike",
+          "activity": "Indoor Cycling (Rouvy, IM Texas)",
+          "minutes": 90.5,
+          "distanceMi": 25.55,
+          "pace": "16.9 mph",
+          "startEt": "08:02",
+          "planned": true,
+          "completionPct": 101,
+          "notes": "Indoor Rouvy (IM Texas) on the Wahoo/Kickr; 8:02 AM ET; 1:30:31 / 25.55 mi @ 16.9 mph; avg/max HR 114/127; 92 W avg, 94 W NP (Rouvy); cadence not recorded; 650 cal. Foundation week 11 step-back long ride (planned 90 min easy). 101% of 90. vs Nov 21 same IM Texas long 2:00:07 / 35.83 mi @ 17.9 mph, 92 W, HR 120/139, 869 cal: 29:36 shorter, \u221210.28 mi, \u22121.0 mph (Rouvy virtual-course speed), same 92 W, avg HR \u22126, max \u221212, \u2212219 cal \u2014 same power, easier HR on the step-back duration. vs Nov 7 Rouvy long 1:50:18 / 32.46 mi @ 17.7 mph, 95 W, HR 122/144, 813 cal: 19:47 shorter, \u22126.91 mi, \u22123 W same source, avg HR \u22128, max \u221217, \u2212163 cal. vs Nov 25 midweek IM Texas 0:50:07 / 15.72 mi @ 18.8 mph, 103 W, HR 115/133, 394 cal: +40:24, +9.83 mi, \u221211 W, avg HR \u22121, max \u22126 \u2014 nearly the same easy HR for a much longer ride. vs Nov 19 same course 1:00:04 / 19.18 mi @ 19.2 mph, 107 W, HR 123/145, 489 cal: +30:27, \u221215 W, avg HR \u22129, max \u221218. vs Nov 11 60-min Rouvy 1:00:20, 105 W / 106 W NP, HR 122/172, 481 cal: +30:11, \u221213 W (NP 94 vs 106), avg HR \u22128. vs Nov 14 gym-bike 110 (HR 105/125, 506 cal): 20 min shorter, avg HR +9; power not compared (no power on the gym bike). vs Oct 17 prior 90-min indoor 90 min / 18.02 mi @ 12.0 mph: same planned duration; speed and power not compared (pre-Rouvy source). Cadence was not recorded, so no cadence comparison. A controlled, easy step-back long ride; no fatigue flag after yesterday\u2019s run + swim.",
+          "activityId": 25226093630,
+          "avgHr": 114,
+          "maxHr": 127,
+          "avgPowerW": 92,
+          "calories": 650
+        }
+      ]
     },
     {
       "date": "2026-11-29",
