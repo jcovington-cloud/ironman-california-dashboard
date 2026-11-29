@@ -14,7 +14,7 @@
     "overUnderTolerance": 50,
     "currentPhase": "Foundation",
     "timezone": "America/New_York",
-    "lastUpdated": "2026-11-28T09:39:05-05:00",
+    "lastUpdated": "2026-11-28T23:37:10-05:00",
     "sources": [
       "Garmin",
       "MyFitnessPal",
@@ -226,10 +226,10 @@
     "lastRefresh": {
       "routine": "Nightly MFP final numbers",
       "slot": "nightly",
-      "date": "2026-11-26",
+      "date": "2026-11-28",
       "materialChange": true,
-      "notes": "Nightly MFP finals for 2026-11-26 training day (Run 30 min easy, completed outdoor Virginia Beach 6x30\" strides 0:39:39 / 3.03 mi @ 13:05/mi, 132%; 475 cal): 2247 vs exercise-adjusted 2835 (base 2360 + 475 run); -588 Under. P73/C203/F108. Protein 69 g short of 142; fat 13 g over the 95 goal; diary not marked complete. Added missing Nov 26 row to locked Daily Log (row 83) with Garmin + MFP.",
-      "iso": "2026-11-27T23:54:05-05:00"
+      "notes": "Nightly MFP finals for 2026-11-28 training day (Bike 90 min easy, completed Indoor Rouvy IM Texas 1:30:31 / 25.55 mi @ 16.9 mph, 101%; 650 cal): 964 vs exercise-adjusted 3010 (base 2360 + 650 bike); -2046 Under. P36/C55/F69. Protein 115 g short of 151; fat 32 g under the 101 goal; dinner and snacks empty; diary not marked complete. Added missing Nov 28 row to locked Daily Log (row 85) with Garmin + MFP.",
+      "iso": "2026-11-28T23:37:10-05:00"
     },
     "poolSchedule": {
       "checked": "2026-11-17",
@@ -3235,13 +3235,13 @@
       "workoutStatus": "Completed",
       "workoutCompletionPct": 101,
       "plannedCalories": 3010,
-      "mfpCalories": null,
-      "calorieDelta": null,
-      "overUnder": null,
-      "protein": null,
-      "carbs": null,
-      "fat": null,
-      "nutritionNotes": "Foundation week 11 (Thanksgiving step-back)",
+      "mfpCalories": 964,
+      "calorieDelta": -2046,
+      "overUnder": "Under",
+      "protein": 36,
+      "carbs": 55,
+      "fat": 69,
+      "nutritionNotes": "Final (nightly MFP): 964 vs exercise-adjusted 3010 (base 2360 + 650 bike); -2046 Under. P36/C55/F69. Protein 115 g short of 151; fat 32 g under the 101 goal; dinner and snacks empty; diary not marked complete.",
       "workoutNotes": "Indoor Rouvy (IM Texas) on the Wahoo/Kickr; 8:02 AM ET; 1:30:31 / 25.55 mi @ 16.9 mph; avg/max HR 114/127; 92 W avg, 94 W NP (Rouvy); cadence not recorded; 650 cal. Foundation week 11 step-back long ride (planned 90 min easy). 101% of 90. vs Nov 21 same IM Texas long 2:00:07 / 35.83 mi @ 17.9 mph, 92 W, HR 120/139, 869 cal: 29:36 shorter, \u221210.28 mi, \u22121.0 mph (Rouvy virtual-course speed), same 92 W, avg HR \u22126, max \u221212, \u2212219 cal \u2014 same power, easier HR on the step-back duration. vs Nov 7 Rouvy long 1:50:18 / 32.46 mi @ 17.7 mph, 95 W, HR 122/144, 813 cal: 19:47 shorter, \u22126.91 mi, \u22123 W same source, avg HR \u22128, max \u221217, \u2212163 cal. vs Nov 25 midweek IM Texas 0:50:07 / 15.72 mi @ 18.8 mph, 103 W, HR 115/133, 394 cal: +40:24, +9.83 mi, \u221211 W, avg HR \u22121, max \u22126 \u2014 nearly the same easy HR for a much longer ride. vs Nov 19 same course 1:00:04 / 19.18 mi @ 19.2 mph, 107 W, HR 123/145, 489 cal: +30:27, \u221215 W, avg HR \u22129, max \u221218. vs Nov 11 60-min Rouvy 1:00:20, 105 W / 106 W NP, HR 122/172, 481 cal: +30:11, \u221213 W (NP 94 vs 106), avg HR \u22128. vs Nov 14 gym-bike 110 (HR 105/125, 506 cal): 20 min shorter, avg HR +9; power not compared (no power on the gym bike). vs Oct 17 prior 90-min indoor 90 min / 18.02 mi @ 12.0 mph: same planned duration; speed and power not compared (pre-Rouvy source). Cadence was not recorded, so no cadence comparison. A controlled, easy step-back long ride; no fatigue flag after yesterday\u2019s run + swim.",
       "sessions": [
         {
