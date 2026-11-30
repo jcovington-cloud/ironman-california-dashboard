@@ -14,7 +14,7 @@
     "overUnderTolerance": 50,
     "currentPhase": "Base 1",
     "timezone": "America/New_York",
-    "lastUpdated": "2026-11-30T07:06:17-05:00",
+    "lastUpdated": "2026-11-30T07:17:00-05:00",
     "sources": [
       "Garmin",
       "MyFitnessPal",
@@ -219,9 +219,14 @@
         "date": "2026-11-23",
         "lb": 245.6,
         "note": "Monday weigh-in (+1.2 lb vs Nov 16)"
+      },
+      {
+        "date": "2026-11-30",
+        "lb": 247,
+        "note": "Monday weigh-in (+1.4 lb vs Nov 23)"
       }
     ],
-    "weightCurrentLb": 245.6,
+    "weightCurrentLb": 247,
     "sessionsNote": "Each day keeps one workouts[] row for plan + MFP nutrition. All Garmin activities for that day go in sessions[]. Legacy garmin* fields = primary/planned activity. Future refreshes MUST preserve every Garmin session for a day \u2014 never bury extras only in workoutNotes.",
     "lastRefresh": {
       "routine": "Nightly MFP final numbers",
@@ -3321,7 +3326,7 @@
       "carbs": null,
       "fat": null,
       "nutritionNotes": "Base 1 week 1 (test week) (Friel)",
-      "workoutNotes": "Two sessions: planned Strength 30 min (Anatomical Adaptation), then extra easy outdoor cardio. Base 1 week 1 (test week). Strength 6:00 AM ET; 0:30:21; avg/max HR 95/144; 173 cal; 101% of 30. First logged Base 1 AA session; no earlier strength Garmin to compare. HR mostly stayed in the 80s\u2013100s with a max of 144, which fits light weight and rest between sets. Also extra easy outdoor cardio 6:33 AM ET: Garmin \u201cVirginia Beach Running\u201d 0:23:51 / 1.54 mi @ 15:27/mi; avg/max HR 112/125; 223 cal (running power not compared). Garmin\u2019s walk/run detect logged almost all of it as walking (~1.51 mi / 23:23) with only ~50 m of jogging, so this was a very easy spin after strength, not a training run. First mile ~15:30 @ avg HR 107; last 0.54 mi ~15:19 @ avg HR 120. vs Nov 27 extra easy VB run 0:44:30 / 3.05 mi @ 14:37/mi, HR 121/129: 20:39 shorter, \u22121.51 mi, 50 s/mi slower, avg HR \u22129, max \u22124. vs Nov 1 easy VB 0:49:24 / 3.37 mi @ 14:39/mi, HR 114/126: 25:33 shorter, \u22121.83 mi, 48 s/mi slower, avg HR \u22122, max \u22121. vs Nov 2 optional rest-day VB 0:48:42 / 3.38 mi @ 14:26/mi, HR 126/140: 24:51 shorter, \u22121.84 mi, 1:01/mi slower, avg HR \u221214, max \u221215. vs Oct 19 optional rest-day VB 0:42:39 / 2.95 mi @ 14:29/mi, avg HR 125: 18:48 shorter, \u22121.41 mi, 58 s/mi slower, avg HR \u221213. vs Oct 11 easy VB 0:52:16 / 3.53 mi @ 14:49/mi, avg HR 121: 28:25 shorter, \u22121.99 mi, 38 s/mi slower, avg HR \u22129. Closest in length is the Oct 5 optional treadmill 20:05 / 1.41 mi, avg HR 111: today 3:46 longer, similar avg HR (treadmill pace not compared). Monday weigh-in not yet reported.",
+      "workoutNotes": "Two sessions: planned Strength 30 min (Anatomical Adaptation), then extra easy outdoor cardio. Base 1 week 1 (test week). Strength 6:00 AM ET; 0:30:21; avg/max HR 95/144; 173 cal; 101% of 30. First logged Base 1 AA session; no earlier strength Garmin to compare. HR mostly stayed in the 80s\u2013100s with a max of 144, which fits light weight and rest between sets. Also extra easy outdoor cardio 6:33 AM ET: Garmin \u201cVirginia Beach Running\u201d 0:23:51 / 1.54 mi @ 15:27/mi; avg/max HR 112/125; 223 cal (running power not compared). Garmin\u2019s walk/run detect logged almost all of it as walking (~1.51 mi / 23:23) with only ~50 m of jogging, so this was a very easy spin after strength, not a training run. First mile ~15:30 @ avg HR 107; last 0.54 mi ~15:19 @ avg HR 120. vs Nov 27 extra easy VB run 0:44:30 / 3.05 mi @ 14:37/mi, HR 121/129: 20:39 shorter, \u22121.51 mi, 50 s/mi slower, avg HR \u22129, max \u22124. vs Nov 1 easy VB 0:49:24 / 3.37 mi @ 14:39/mi, HR 114/126: 25:33 shorter, \u22121.83 mi, 48 s/mi slower, avg HR \u22122, max \u22121. vs Nov 2 optional rest-day VB 0:48:42 / 3.38 mi @ 14:26/mi, HR 126/140: 24:51 shorter, \u22121.84 mi, 1:01/mi slower, avg HR \u221214, max \u221215. vs Oct 19 optional rest-day VB 0:42:39 / 2.95 mi @ 14:29/mi, avg HR 125: 18:48 shorter, \u22121.41 mi, 58 s/mi slower, avg HR \u221213. vs Oct 11 easy VB 0:52:16 / 3.53 mi @ 14:49/mi, avg HR 121: 28:25 shorter, \u22121.99 mi, 38 s/mi slower, avg HR \u22129. Closest in length is the Oct 5 optional treadmill 20:05 / 1.41 mi, avg HR 111: today 3:46 longer, similar avg HR (treadmill pace not compared). Jon said this was easy outside to stretch out his legs, not a training run. Weigh-in 247 lb (prev 245.6 Nov 23; baseline 249, total loss 2.0 lb; +1.4 vs last week).",
       "sessions": [
         {
           "sport": "Strength",
@@ -3347,7 +3352,7 @@
           "startEt": "06:33",
           "planned": false,
           "completionPct": null,
-          "notes": "Extra easy outdoor cardio 6:33 AM ET: Garmin \u201cVirginia Beach Running\u201d 0:23:51 / 1.54 mi @ 15:27/mi; avg/max HR 112/125; 223 cal (running power not compared). Garmin\u2019s walk/run detect logged almost all of it as walking (~1.51 mi / 23:23) with only ~50 m of jogging, so this was a very easy spin after strength, not a training run. First mile ~15:30 @ avg HR 107; last 0.54 mi ~15:19 @ avg HR 120. vs Nov 27 extra easy VB run 0:44:30 / 3.05 mi @ 14:37/mi, HR 121/129: 20:39 shorter, \u22121.51 mi, 50 s/mi slower, avg HR \u22129, max \u22124. vs Nov 1 easy VB 0:49:24 / 3.37 mi @ 14:39/mi, HR 114/126: 25:33 shorter, \u22121.83 mi, 48 s/mi slower, avg HR \u22122, max \u22121. vs Nov 2 optional rest-day VB 0:48:42 / 3.38 mi @ 14:26/mi, HR 126/140: 24:51 shorter, \u22121.84 mi, 1:01/mi slower, avg HR \u221214, max \u221215. vs Oct 19 optional rest-day VB 0:42:39 / 2.95 mi @ 14:29/mi, avg HR 125: 18:48 shorter, \u22121.41 mi, 58 s/mi slower, avg HR \u221213. vs Oct 11 easy VB 0:52:16 / 3.53 mi @ 14:49/mi, avg HR 121: 28:25 shorter, \u22121.99 mi, 38 s/mi slower, avg HR \u22129. Closest in length is the Oct 5 optional treadmill 20:05 / 1.41 mi, avg HR 111: today 3:46 longer, similar avg HR (treadmill pace not compared).",
+          "notes": "Extra easy outdoor cardio 6:33 AM ET: Garmin \u201cVirginia Beach Running\u201d 0:23:51 / 1.54 mi @ 15:27/mi; avg/max HR 112/125; 223 cal (running power not compared). Garmin\u2019s walk/run detect logged almost all of it as walking (~1.51 mi / 23:23) with only ~50 m of jogging, so this was a very easy spin after strength, not a training run. First mile ~15:30 @ avg HR 107; last 0.54 mi ~15:19 @ avg HR 120. vs Nov 27 extra easy VB run 0:44:30 / 3.05 mi @ 14:37/mi, HR 121/129: 20:39 shorter, \u22121.51 mi, 50 s/mi slower, avg HR \u22129, max \u22124. vs Nov 1 easy VB 0:49:24 / 3.37 mi @ 14:39/mi, HR 114/126: 25:33 shorter, \u22121.83 mi, 48 s/mi slower, avg HR \u22122, max \u22121. vs Nov 2 optional rest-day VB 0:48:42 / 3.38 mi @ 14:26/mi, HR 126/140: 24:51 shorter, \u22121.84 mi, 1:01/mi slower, avg HR \u221214, max \u221215. vs Oct 19 optional rest-day VB 0:42:39 / 2.95 mi @ 14:29/mi, avg HR 125: 18:48 shorter, \u22121.41 mi, 58 s/mi slower, avg HR \u221213. vs Oct 11 easy VB 0:52:16 / 3.53 mi @ 14:49/mi, avg HR 121: 28:25 shorter, \u22121.99 mi, 38 s/mi slower, avg HR \u22129. Closest in length is the Oct 5 optional treadmill 20:05 / 1.41 mi, avg HR 111: today 3:46 longer, similar avg HR (treadmill pace not compared). Jon said this was easy outside to stretch out his legs, not a training run.",
           "activityId": 25244306116,
           "avgHr": 112,
           "maxHr": 125,
