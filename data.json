@@ -14,7 +14,7 @@
     "overUnderTolerance": 50,
     "currentPhase": "Foundation",
     "timezone": "America/New_York",
-    "lastUpdated": "2026-11-29T08:17:58-05:00",
+    "lastUpdated": "2026-11-29T23:29:15-05:00",
     "sources": [
       "Garmin",
       "MyFitnessPal",
@@ -224,12 +224,12 @@
     "weightCurrentLb": 245.6,
     "sessionsNote": "Each day keeps one workouts[] row for plan + MFP nutrition. All Garmin activities for that day go in sessions[]. Legacy garmin* fields = primary/planned activity. Future refreshes MUST preserve every Garmin session for a day \u2014 never bury extras only in workoutNotes.",
     "lastRefresh": {
-      "routine": "Nov 29 Run 70 log + Nov 28 MFP update",
-      "slot": "morning",
+      "routine": "Nightly MFP final numbers",
+      "slot": "nightly",
       "date": "2026-11-29",
       "materialChange": true,
-      "notes": "Logged Nov 29 Run 70 (Foundation week 11 step-back): Outdoor Virginia Beach, 6:51 AM ET, 1:11:31 / 5.5 mi @ 13:00/mi, avg/max HR 138/160, 849 cal, 102% of 70 (Garmin 25235510810). Updated Nov 28 MFP after Jon added missing items: 2530 vs exercise-adjusted 3010 (base 2360 + 650 bike); -480 Under. P79/C213/F132. Protein 72 g short of 151; fat 31 g over the 101 goal; lunch revised, dinner and snacks added; diary not marked complete.",
-      "iso": "2026-11-29T08:17:58-05:00"
+      "notes": "Nightly MFP finals for 2026-11-29 training day (Run 70 min easy, completed Virginia Beach 1:11:31 / 5.5 mi @ 13:00/mi, 102%; 849 cal): 2887 vs exercise-adjusted 3209 (base 2360 + 849 run); -322 Under. P117/C371/F115. Protein 43 g short of 160; fat 8 g over the 107 goal; snacks empty; diary not marked complete. Locked Daily Log row 86 updated in place (L-S written; A-K and T left as-is).",
+      "iso": "2026-11-29T23:29:15-05:00"
     },
     "poolSchedule": {
       "checked": "2026-11-17",
@@ -3274,14 +3274,14 @@
       "garminPace": "13:00/mi",
       "workoutStatus": "Completed",
       "workoutCompletionPct": 102,
-      "plannedCalories": null,
-      "mfpCalories": null,
-      "calorieDelta": null,
-      "overUnder": null,
-      "protein": null,
-      "carbs": null,
-      "fat": null,
-      "nutritionNotes": "Foundation week 11 (Thanksgiving step-back)",
+      "plannedCalories": 3209,
+      "mfpCalories": 2887,
+      "calorieDelta": -322,
+      "overUnder": "Under",
+      "protein": 117,
+      "carbs": 371,
+      "fat": 115,
+      "nutritionNotes": "Final (nightly MFP): 2887 vs exercise-adjusted 3209 (base 2360 + 849 run); -322 Under. P117/C371/F115. Protein 43 g short of 160; fat 8 g over the 107 goal; snacks empty; diary not marked complete.",
       "workoutNotes": "Outdoor Virginia Beach; 6:51 AM ET; 1:11:31 / 5.5 mi @ 13:00/mi; avg/max HR 138/160; cadence 154 spm; 849 cal. Foundation week 11 step-back long run (planned 70 min easy). 102% of 70. Mile splits: 13:18 (HR 131/153), 12:51 (136/157), 13:17 (139/157), 12:45 (142/160), 13:10 (138/157), then 6:11 leftover @ 12:22 (143/160) \u2014 first mile the easiest, mild avg-HR rise through mile 4, then it settled; last half-mile picked up rather than faded. vs Nov 22 long run at Virginia Beach 1:32:05 / 7.11 mi @ 12:57/mi, HR 138/163, 1098 cal: 20:34 shorter, \u22121.61 mi, 3 s/mi slower, same avg HR, max \u22123, \u2212249 cal \u2014 same easy average on the planned step-back duration. vs Nov 8 long run at Virginia Beach 1:21:03 / 6.30 mi @ 12:52/mi, HR 138/165, 964 cal: 9:32 shorter, \u22120.80 mi, 8 s/mi slower, same avg HR, max \u22125, \u2212115 cal. vs Nov 15 hilly long run in Campbell County 1:26:41 / 6.69 mi @ 12:58/mi, HR 148/171: 15:10 shorter, \u22121.19 mi, 2 s/mi slower, avg HR \u221210, max \u221211, as expected off the hills and on a step-back. vs Oct 18 long run at Virginia Beach 80 min / 6.04 mi @ 13:10/mi, HR 136/159, 919 cal: about 8.5 min shorter, \u22120.54 mi, 10 s/mi faster, avg HR +2, max +1. vs Oct 9 same planned 70-min outdoor (Campbell County) 1:11:51 / 5.24 mi @ 13:43/mi, HR 137/162, 805 cal: 20 s shorter, +0.26 mi, 43 s/mi faster, avg HR +1, max \u22122. vs Oct 4 treadmill Run 70 1:13:08 / 6.02 mi, HR 142/163, 870 cal: 1:37 shorter, avg HR \u22124, max \u22123 (treadmill pace not compared). vs Nov 27 shorter easy VB 0:44:30 / 3.05 mi @ 14:37/mi, HR 121/129: +27:01, +2.45 mi, 1:37/mi faster, avg HR +17, max +31 \u2014 expected for a long run versus that very easy short run.",
       "sessions": [
         {
