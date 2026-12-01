@@ -14,7 +14,7 @@
     "overUnderTolerance": 50,
     "currentPhase": "Base 1",
     "timezone": "America/New_York",
-    "lastUpdated": "2026-11-30T07:17:00-05:00",
+    "lastUpdated": "2026-11-30T23:36:43-05:00",
     "sources": [
       "Garmin",
       "MyFitnessPal",
@@ -231,10 +231,10 @@
     "lastRefresh": {
       "routine": "Nightly MFP final numbers",
       "slot": "nightly",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "materialChange": true,
-      "notes": "Nightly MFP finals for 2026-11-29 training day (Run 70 min easy, completed Virginia Beach 1:11:31 / 5.5 mi @ 13:00/mi, 102%; 849 cal): 2887 vs exercise-adjusted 3209 (base 2360 + 849 run); -322 Under. P117/C371/F115. Protein 43 g short of 160; fat 8 g over the 107 goal; snacks empty; diary not marked complete. Locked Daily Log row 86 updated in place (L-S written; A-K and T left as-is).",
-      "iso": "2026-11-29T23:29:15-05:00"
+      "notes": "Nightly MFP finals for 2026-11-30 training day (Strength 30 min Anatomical Adaptation, completed 0:30:21, 101%, 173 cal; plus extra easy outdoor walk 0:23:51 / 1.54 mi, 223 cal): 2334 vs exercise-adjusted 2756 (base 2360 + 396); -422 Under. P217/C226/F157. Protein 79 g over the 138 goal; fat 65 g over the 92 goal; snacks empty; diary not marked complete. Locked Daily Log row 87 updated in place (L-S written; A-K and T left as-is). Weigh-in 247 lb already logged.",
+      "iso": "2026-11-30T23:36:43-05:00"
     },
     "poolSchedule": {
       "checked": "2026-11-17",
@@ -3318,14 +3318,14 @@
       "garminPace": null,
       "workoutStatus": "Completed",
       "workoutCompletionPct": 101,
-      "plannedCalories": null,
-      "mfpCalories": null,
-      "calorieDelta": null,
-      "overUnder": null,
-      "protein": null,
-      "carbs": null,
-      "fat": null,
-      "nutritionNotes": "Base 1 week 1 (test week) (Friel)",
+      "plannedCalories": 2756,
+      "mfpCalories": 2334,
+      "calorieDelta": -422,
+      "overUnder": "Under",
+      "protein": 217,
+      "carbs": 226,
+      "fat": 157,
+      "nutritionNotes": "Final (nightly MFP): 2334 vs exercise-adjusted 2756 (base 2360 + 396 from strength and easy outdoor); -422 Under. P217/C226/F157. Protein 79 g over the 138 goal; fat 65 g over the 92 goal; snacks empty; diary not marked complete.",
       "workoutNotes": "Two sessions: planned Strength 30 min (Anatomical Adaptation), then extra easy outdoor cardio. Base 1 week 1 (test week). Strength 6:00 AM ET; 0:30:21; avg/max HR 95/144; 173 cal; 101% of 30. First logged Base 1 AA session; no earlier strength Garmin to compare. HR mostly stayed in the 80s\u2013100s with a max of 144, which fits light weight and rest between sets. Also extra easy outdoor cardio 6:33 AM ET: Garmin \u201cVirginia Beach Running\u201d 0:23:51 / 1.54 mi @ 15:27/mi; avg/max HR 112/125; 223 cal (running power not compared). Garmin\u2019s walk/run detect logged almost all of it as walking (~1.51 mi / 23:23) with only ~50 m of jogging, so this was a very easy spin after strength, not a training run. First mile ~15:30 @ avg HR 107; last 0.54 mi ~15:19 @ avg HR 120. vs Nov 27 extra easy VB run 0:44:30 / 3.05 mi @ 14:37/mi, HR 121/129: 20:39 shorter, \u22121.51 mi, 50 s/mi slower, avg HR \u22129, max \u22124. vs Nov 1 easy VB 0:49:24 / 3.37 mi @ 14:39/mi, HR 114/126: 25:33 shorter, \u22121.83 mi, 48 s/mi slower, avg HR \u22122, max \u22121. vs Nov 2 optional rest-day VB 0:48:42 / 3.38 mi @ 14:26/mi, HR 126/140: 24:51 shorter, \u22121.84 mi, 1:01/mi slower, avg HR \u221214, max \u221215. vs Oct 19 optional rest-day VB 0:42:39 / 2.95 mi @ 14:29/mi, avg HR 125: 18:48 shorter, \u22121.41 mi, 58 s/mi slower, avg HR \u221213. vs Oct 11 easy VB 0:52:16 / 3.53 mi @ 14:49/mi, avg HR 121: 28:25 shorter, \u22121.99 mi, 38 s/mi slower, avg HR \u22129. Closest in length is the Oct 5 optional treadmill 20:05 / 1.41 mi, avg HR 111: today 3:46 longer, similar avg HR (treadmill pace not compared). Jon said this was easy outside to stretch out his legs, not a training run. Weigh-in 247 lb (prev 245.6 Nov 23; baseline 249, total loss 2.0 lb; +1.4 vs last week).",
       "sessions": [
         {
