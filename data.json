@@ -14,7 +14,7 @@
     "overUnderTolerance": 50,
     "currentPhase": "Base 1",
     "timezone": "America/New_York",
-    "lastUpdated": "2026-12-01T23:56:48-05:00",
+    "lastUpdated": "2026-12-02T07:08:46-05:00",
     "sources": [
       "Garmin",
       "MyFitnessPal",
@@ -229,12 +229,12 @@
     "weightCurrentLb": 247,
     "sessionsNote": "Each day keeps one workouts[] row for plan + MFP nutrition. All Garmin activities for that day go in sessions[]. Legacy garmin* fields = primary/planned activity. Future refreshes MUST preserve every Garmin session for a day \u2014 never bury extras only in workoutNotes.",
     "lastRefresh": {
-      "routine": "Nightly MFP final numbers",
-      "slot": "nightly",
-      "date": "2026-12-01",
+      "routine": "Run LTHR field test",
+      "slot": "morning",
+      "date": "2026-12-02",
       "materialChange": true,
-      "notes": "Nightly MFP finals for 2026-12-01 rest day (run LTHR test moved to Wed Dec 2; Training Calendar empty; no Garmin activity): 2327 vs base 2360; -33 On target. P150/C161/F132. Protein 32 g over the 118 goal; fat 53 g over the 79 goal; snacks empty; diary not marked complete. Locked Daily Log row 88 created/filled in place (A-T written; row 87 left as-is). Status remains Moved.",
-      "iso": "2026-12-01T23:56:48-05:00"
+      "notes": "Dec 2 run LTHR test completed (Garmin 25266972464): run LTHR 155 bpm; Friel run zones set in meta.runHRZones. Daily Log row 89 prepared as TSV (not written).",
+      "iso": "2026-12-02T07:12:00-05:00"
     },
     "poolSchedule": {
       "checked": "2026-11-17",
@@ -298,7 +298,64 @@
       "note": "IRONMAN/Visit Sacramento host agreement runs through 2028.",
       "url": "https://www.ironman.com/races/im-california"
     },
-    "planNote": "Waco 70.3 phase plan applied 2026-11-17 (2:1 load/recovery cycles). Draft: /workspace/waco-plan-draft.md"
+    "planNote": "Waco 70.3 phase plan applied 2026-11-17 (2:1 load/recovery cycles). Draft: /workspace/waco-plan-draft.md",
+    "runLTHR": {
+      "bpm": 155,
+      "date": "2026-12-02",
+      "source": "Garmin activity 25266972464 (wrist HR): Friel 30-min field test, avg HR of last 20 min of the TT = 154.8; full-TT avg 152; TT 2.66 mi @ 11:18/mi; 7 walk breaks flagged",
+      "method": "Friel 30-min TT, last 20 min",
+      "confidence": "good (continuous wrist HR; run/walk breaks)"
+    },
+    "runHRZones": {
+      "date": "2026-12-02",
+      "lthr": 155,
+      "method": "Friel run zones",
+      "source": "Garmin activity 25266972464",
+      "zones": [
+        {
+          "zone": "Z1",
+          "pctLTHR": "<85%",
+          "minBpm": null,
+          "maxBpm": 131
+        },
+        {
+          "zone": "Z2",
+          "pctLTHR": "85-89%",
+          "minBpm": 132,
+          "maxBpm": 139
+        },
+        {
+          "zone": "Z3",
+          "pctLTHR": "90-94%",
+          "minBpm": 140,
+          "maxBpm": 146
+        },
+        {
+          "zone": "Z4",
+          "pctLTHR": "95-99%",
+          "minBpm": 147,
+          "maxBpm": 154
+        },
+        {
+          "zone": "Z5a",
+          "pctLTHR": "100-102%",
+          "minBpm": 155,
+          "maxBpm": 159
+        },
+        {
+          "zone": "Z5b",
+          "pctLTHR": "103-106%",
+          "minBpm": 160,
+          "maxBpm": 164
+        },
+        {
+          "zone": "Z5c",
+          "pctLTHR": ">106%",
+          "minBpm": 165,
+          "maxBpm": null
+        }
+      ]
+    }
   },
   "workouts": [
     {
@@ -3389,12 +3446,12 @@
       "plannedSession": "Run Test 55 min (LTHR field test) (moved from Tue)",
       "plannedMinutes": 55,
       "plannedSport": "Run",
-      "garminActivity": null,
-      "garminMinutes": null,
-      "garminDistance": null,
-      "garminPace": null,
-      "workoutStatus": "Planned",
-      "workoutCompletionPct": null,
+      "garminActivity": "Running",
+      "garminMinutes": 57.8,
+      "garminDistance": 4.66,
+      "garminPace": "12:25/mi",
+      "workoutStatus": "Completed",
+      "workoutCompletionPct": 105,
       "plannedCalories": null,
       "mfpCalories": null,
       "calorieDelta": null,
@@ -3403,8 +3460,24 @@
       "carbs": null,
       "fat": null,
       "nutritionNotes": "Base 1 week 1 (test week) (Friel)",
-      "workoutNotes": "5:30 AM ET \u00b7 Base 1 week 1 (test week) \u2014 15 min easy warmup, then 30-min solo time trial (steady, hardest even effort). Lap at 10 min: average HR of the last 20 min = run LTHR. 10 min easy cool-down. Sets run HR zones. Moved from Tue Dec 1. Bike 60 min easy moved to Fri Dec 4.",
-      "sessions": []
+      "workoutNotes": "Outdoor Virginia Beach; 6:03 AM ET; Garmin \u201cLTHR Field Test (Friel 30 min)\u201d, activity 25266972464; 57:48 / 4.66 mi @ 12:25/mi; avg/max HR 143/167; 741 cal; 17\u00b0C; Garmin TE 3.4 (Lactate Threshold), workout compliance 100, RPE 80, feel 75 (running power not used). Structure: 15:00 easy warm-up (1.03 mi, HR 128), 30:00 time trial (2.66 mi @ 11:18/mi, avg/max HR 152/167), then 12:48 cool-down (0.97 mi @ 13:14, HR 142). RUN LTHR = 155 bpm (Friel: average HR over the last 20 min of the 30-min TT = 154.8; running-only samples in that window average 155.3). Full-TT avg HR 152. Last-20 pace 11:03/mi. Pacing: first 15 min 11:23/mi @ HR 150 vs second 15 min 11:13/mi @ HR 154 \u2014 even to slightly negative overall, HR drifting up 5 bpm, but it was not one continuous run: the first 3 TT minutes were a hot start at ~10:30/mi (HR to 167), and there were 7 walk/slow-jog breaks (~7.5 of the 30 min; cadence ~145, ~14:30/mi, HR dipping to ~130\u2013140): 3:55\u20136:11 and 7:37\u20139:06 into the TT, plus five 30\u201355 s breaks in the last 20 min (about 3.8 min total). Running-only TT pace was ~10:35/mi. Data quality: wrist HR looked clean (no dropouts or spikes; largest 1-s change 4 bpm; no samples under 121 in the TT), TT was the full 30:00, but the walk breaks mean this is not a continuous steady effort \u2014 treat LTHR 155 as a good, slightly conservative estimate (HR dips on the breaks; running-only 155 in the last 20 min, peak 164). Activity was 57:48 vs 55 planned (105%) because the cool-down ran 12:48 and the warm-up/TT started at 6:03 rather than 5:30. Run HR zones (Friel, LTHR 155): Z1 <132 (<85%); Z2 132\u2013139 (85\u201389%); Z3 140\u2013146 (90\u201394%); Z4 147\u2013154 (95\u201399%); Z5a 155\u2013159 (100\u2013102%); Z5b 160\u2013164 (103\u2013106%); Z5c 165+ (>106%). Garmin device zones NOT changed. Progress (first LTHR test of the build, no earlier test to compare): best 30-min windows from earlier runs were Nov 8 12:41/mi @ HR 141, Nov 22 12:47 @ 142, Nov 15 hilly Campbell County 12:52 @ 150 and Nov 29 Run 70 12:56 @ 140 (that whole run 13:00 @ 138). Today's TT at 11:18/mi @ 152 is 1:38/mi faster than Nov 29's best 30 min for +12 bpm, 1:34/mi faster than Nov 15 for +2 bpm, 1:29/mi faster than Nov 22 for +10 bpm, and 1:23/mi faster than Nov 8 for +11 bpm \u2014 the first sustained effort at threshold rather than easy aerobic pace; about 17\u00b0C and flat, so not a like-for-like with Nov 15's hills. Easy-run implication: Thursday's easy run should sit in Z1\u2013Z2 (about \u2264139 bpm).",
+      "sessions": [
+        {
+          "sport": "Run",
+          "activity": "Running (Virginia Beach) \u2014 LTHR Field Test (Friel 30 min)",
+          "minutes": 57.8,
+          "distanceMi": 4.66,
+          "pace": "12:25/mi",
+          "startEt": "06:03",
+          "planned": true,
+          "completionPct": 105,
+          "notes": "Outdoor Virginia Beach; 6:03 AM ET; Garmin \u201cLTHR Field Test (Friel 30 min)\u201d, activity 25266972464; 57:48 / 4.66 mi @ 12:25/mi; avg/max HR 143/167; 741 cal; 17\u00b0C; Garmin TE 3.4 (Lactate Threshold), workout compliance 100, RPE 80, feel 75 (running power not used). Structure: 15:00 easy warm-up (1.03 mi, HR 128), 30:00 time trial (2.66 mi @ 11:18/mi, avg/max HR 152/167), then 12:48 cool-down (0.97 mi @ 13:14, HR 142). RUN LTHR = 155 bpm (Friel: average HR over the last 20 min of the 30-min TT = 154.8; running-only samples in that window average 155.3). Full-TT avg HR 152. Last-20 pace 11:03/mi. Pacing: first 15 min 11:23/mi @ HR 150 vs second 15 min 11:13/mi @ HR 154 \u2014 even to slightly negative overall, HR drifting up 5 bpm, but it was not one continuous run: the first 3 TT minutes were a hot start at ~10:30/mi (HR to 167), and there were 7 walk/slow-jog breaks (~7.5 of the 30 min; cadence ~145, ~14:30/mi, HR dipping to ~130\u2013140): 3:55\u20136:11 and 7:37\u20139:06 into the TT, plus five 30\u201355 s breaks in the last 20 min (about 3.8 min total). Running-only TT pace was ~10:35/mi. Data quality: wrist HR looked clean (no dropouts or spikes; largest 1-s change 4 bpm; no samples under 121 in the TT), TT was the full 30:00, but the walk breaks mean this is not a continuous steady effort \u2014 treat LTHR 155 as a good, slightly conservative estimate (HR dips on the breaks; running-only 155 in the last 20 min, peak 164). Activity was 57:48 vs 55 planned (105%) because the cool-down ran 12:48 and the warm-up/TT started at 6:03 rather than 5:30. Run HR zones (Friel, LTHR 155): Z1 <132 (<85%); Z2 132\u2013139 (85\u201389%); Z3 140\u2013146 (90\u201394%); Z4 147\u2013154 (95\u201399%); Z5a 155\u2013159 (100\u2013102%); Z5b 160\u2013164 (103\u2013106%); Z5c 165+ (>106%). Garmin device zones NOT changed. Progress (first LTHR test of the build, no earlier test to compare): best 30-min windows from earlier runs were Nov 8 12:41/mi @ HR 141, Nov 22 12:47 @ 142, Nov 15 hilly Campbell County 12:52 @ 150 and Nov 29 Run 70 12:56 @ 140 (that whole run 13:00 @ 138). Today's TT at 11:18/mi @ 152 is 1:38/mi faster than Nov 29's best 30 min for +12 bpm, 1:34/mi faster than Nov 15 for +2 bpm, 1:29/mi faster than Nov 22 for +10 bpm, and 1:23/mi faster than Nov 8 for +11 bpm \u2014 the first sustained effort at threshold rather than easy aerobic pace; about 17\u00b0C and flat, so not a like-for-like with Nov 15's hills. Easy-run implication: Thursday's easy run should sit in Z1\u2013Z2 (about \u2264139 bpm).",
+          "activityId": 25266972464,
+          "avgHr": 143,
+          "maxHr": 167,
+          "calories": 741
+        }
+      ]
     },
     {
       "date": "2026-12-03",
