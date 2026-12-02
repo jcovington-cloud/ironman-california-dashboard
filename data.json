@@ -14,7 +14,7 @@
     "overUnderTolerance": 50,
     "currentPhase": "Base 1",
     "timezone": "America/New_York",
-    "lastUpdated": "2026-12-01T06:44:14-05:00",
+    "lastUpdated": "2026-12-01T23:56:48-05:00",
     "sources": [
       "Garmin",
       "MyFitnessPal",
@@ -231,10 +231,10 @@
     "lastRefresh": {
       "routine": "Nightly MFP final numbers",
       "slot": "nightly",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "materialChange": true,
-      "notes": "Nightly MFP finals for 2026-11-30 training day (Strength 30 min Anatomical Adaptation, completed 0:30:21, 101%, 173 cal; plus extra easy outdoor walk 0:23:51 / 1.54 mi, 223 cal): 2334 vs exercise-adjusted 2756 (base 2360 + 396); -422 Under. P217/C226/F157. Protein 79 g over the 138 goal; fat 65 g over the 92 goal; snacks empty; diary not marked complete. Locked Daily Log row 87 updated in place (L-S written; A-K and T left as-is). Weigh-in 247 lb already logged.",
-      "iso": "2026-11-30T23:36:43-05:00"
+      "notes": "Nightly MFP finals for 2026-12-01 rest day (run LTHR test moved to Wed Dec 2; Training Calendar empty; no Garmin activity): 2327 vs base 2360; -33 On target. P150/C161/F132. Protein 32 g over the 118 goal; fat 53 g over the 79 goal; snacks empty; diary not marked complete. Locked Daily Log row 88 created/filled in place (A-T written; row 87 left as-is). Status remains Moved.",
+      "iso": "2026-12-01T23:56:48-05:00"
     },
     "poolSchedule": {
       "checked": "2026-11-17",
@@ -3372,14 +3372,14 @@
       "garminPace": null,
       "workoutStatus": "Moved",
       "workoutCompletionPct": null,
-      "plannedCalories": null,
-      "mfpCalories": null,
-      "calorieDelta": null,
-      "overUnder": null,
-      "protein": null,
-      "carbs": null,
-      "fat": null,
-      "nutritionNotes": "Base 1 week 1 (test week) (Friel)",
+      "plannedCalories": 2360,
+      "mfpCalories": 2327,
+      "calorieDelta": -33,
+      "overUnder": "On target",
+      "protein": 150,
+      "carbs": 161,
+      "fat": 132,
+      "nutritionNotes": "Final (nightly MFP): 2327 vs base 2360 (rest day, no exercise adjustment); -33 On target. P150/C161/F132. Protein 32 g over the 118 goal; fat 53 g over the 79 goal; snacks empty; diary not marked complete.",
       "workoutNotes": "Rest day per Jon; run LTHR test moved to Dec 2",
       "sessions": []
     },
