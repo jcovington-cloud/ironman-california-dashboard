@@ -14,7 +14,7 @@
     "overUnderTolerance": 50,
     "currentPhase": "Base 1",
     "timezone": "America/New_York",
-    "lastUpdated": "2026-12-05T09:30:23-05:00",
+    "lastUpdated": "2026-12-05T09:49:23-05:00",
     "sources": [
       "Garmin",
       "MyFitnessPal",
@@ -229,12 +229,12 @@
     "weightCurrentLb": 247,
     "sessionsNote": "Each day keeps one workouts[] row for plan + MFP nutrition. All Garmin activities for that day go in sessions[]. Legacy garmin* fields = primary/planned activity. Future refreshes MUST preserve every Garmin session for a day \u2014 never bury extras only in workoutNotes.",
     "lastRefresh": {
-      "routine": "Bike LTHR field test log",
+      "routine": "Overview KPI month/sport cards",
       "slot": "morning",
       "date": "2026-12-05",
       "materialChange": true,
-      "notes": "Logged Dec 5 bike LTHR field test (activity 25300407631). Bike LTHR 142 bpm (20-min avg HR 149.2 \u00d7 0.95). Friel cycling zones added. MFP pending nightly sync.",
-      "iso": "2026-12-05T09:30:18-05:00"
+      "notes": "Added meta.bikeFTP 162 W (Rouvy/Kickr, estimated Dec 5). Overview cards: all-time per-sport minutes plus current-month miles/minutes. Dec 5 bike already in all-time totals.",
+      "iso": "2026-12-05T09:49:11-05:00"
     },
     "poolSchedule": {
       "checked": "2026-11-17",
@@ -362,6 +362,14 @@
       "source": "Garmin activity 25300407631 (Rouvy / Wahoo Kickr): Friel 20-min field test, 20-min avg HR 149.2 \u00d7 0.95 = 141.8; TT 7.62 mi @ 22.9 mph, 171 W avg (Rouvy)",
       "method": "Friel 20-min TT, avg HR \u00d7 0.95 (planned protocol; not a 30-min TT)",
       "confidence": "good (continuous HR; complete 20:00 INTERVAL_ACTIVE; no dropouts)"
+    },
+    "bikeFTP": {
+      "watts": 162,
+      "unit": "W",
+      "date": "2026-12-05",
+      "source": "Rouvy / Wahoo Kickr; 20-min avg 171 W \u00d7 0.95",
+      "method": "95% of 20-min power",
+      "estimated": true
     },
     "bikeHRZones": {
       "date": "2026-12-05",
