@@ -14,7 +14,7 @@
     "overUnderTolerance": 50,
     "currentPhase": "Base 1",
     "timezone": "America/New_York",
-    "lastUpdated": "2026-12-03T23:36:39-05:00",
+    "lastUpdated": "2026-12-04T23:33:34-05:00",
     "sources": [
       "Garmin",
       "MyFitnessPal",
@@ -231,10 +231,10 @@
     "lastRefresh": {
       "routine": "Nightly MFP final numbers",
       "slot": "nightly",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "materialChange": true,
-      "notes": "Final (nightly MFP): 2880 vs exercise-adjusted 3003 (base 2360 + 643 run + strength); -123 Under. P134/C357/F106.",
-      "iso": "2026-12-03T23:36:39-05:00"
+      "notes": "Final (nightly MFP): 2369 vs base 2360 (skipped training day, no exercise adjustment); +9 On target. P94/C240/F121.",
+      "iso": "2026-12-04T23:33:33-05:00"
     },
     "poolSchedule": {
       "checked": "2026-11-17",
@@ -3543,17 +3543,17 @@
       "garminMinutes": null,
       "garminDistance": null,
       "garminPace": null,
-      "workoutStatus": "Planned",
+      "workoutStatus": "Skipped",
       "workoutCompletionPct": null,
-      "plannedCalories": null,
-      "mfpCalories": null,
-      "calorieDelta": null,
-      "overUnder": null,
-      "protein": null,
-      "carbs": null,
-      "fat": null,
-      "nutritionNotes": "Base 1 week 1 (test week) (Friel)",
-      "workoutNotes": "5:30 AM ET \u00b7 Base 1 week 1 (test week) \u2014 easy aerobic spin (moved from Wed Dec 2). \u00b7 + 10:30 AM ET \u00b7 Base 1 week 1 (test week) \u2014 technique drills + easy swimming. Baseline: 1000 yd on Oct 16 @ 2:30/100. Prefer lap lanes. Confirm the December Bow Creek pool schedule before going.",
+      "plannedCalories": 2360,
+      "mfpCalories": 2369,
+      "calorieDelta": 9,
+      "overUnder": "On target",
+      "protein": 94,
+      "carbs": 240,
+      "fat": 121,
+      "nutritionNotes": "Final (nightly MFP): 2369 vs base 2360 (skipped training day, no exercise adjustment); +9 On target. P94/C240/F121. Protein 24 g short of the 118 goal; fat 42 g over the 79 goal; snacks empty; diary not marked complete.",
+      "workoutNotes": "Skipped bike and swim per Jon (easier Friday ahead of Sat Dec 5 bike LTHR test). No Garmin activity Dec 4.",
       "sessions": []
     },
     {
