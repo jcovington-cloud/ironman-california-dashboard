@@ -14,7 +14,7 @@
     "overUnderTolerance": 50,
     "currentPhase": "Base 1",
     "timezone": "America/New_York",
-    "lastUpdated": "2026-12-05T09:49:23-05:00",
+    "lastUpdated": "2026-12-05T23:34:50-05:00",
     "sources": [
       "Garmin",
       "MyFitnessPal",
@@ -229,12 +229,12 @@
     "weightCurrentLb": 247,
     "sessionsNote": "Each day keeps one workouts[] row for plan + MFP nutrition. All Garmin activities for that day go in sessions[]. Legacy garmin* fields = primary/planned activity. Future refreshes MUST preserve every Garmin session for a day \u2014 never bury extras only in workoutNotes.",
     "lastRefresh": {
-      "routine": "Overview KPI month/sport cards",
-      "slot": "morning",
+      "routine": "Nightly MFP final numbers",
+      "slot": "nightly",
       "date": "2026-12-05",
       "materialChange": true,
-      "notes": "Added meta.bikeFTP 162 W (Rouvy/Kickr, estimated Dec 5). Overview cards: all-time per-sport minutes plus current-month miles/minutes. Dec 5 bike already in all-time totals.",
-      "iso": "2026-12-05T09:49:11-05:00"
+      "notes": "Final (nightly MFP): 3064 vs exercise-adjusted 2891 (base 2360 + 531 bike); +173 Over. P107/C376/F144.",
+      "iso": "2026-12-05T23:34:50-05:00"
     },
     "poolSchedule": {
       "checked": "2026-11-17",
@@ -3633,14 +3633,14 @@
       "garminPace": "19.1 mph",
       "workoutStatus": "Completed",
       "workoutCompletionPct": 102,
-      "plannedCalories": null,
-      "mfpCalories": null,
-      "calorieDelta": null,
-      "overUnder": null,
-      "protein": null,
-      "carbs": null,
-      "fat": null,
-      "nutritionNotes": "Base 1 week 1 (test week) (Friel). MFP numbers pending the nightly sync.",
+      "plannedCalories": 2891,
+      "mfpCalories": 3064,
+      "calorieDelta": 173,
+      "overUnder": "Over",
+      "protein": 107,
+      "carbs": 376,
+      "fat": 144,
+      "nutritionNotes": "Final (nightly MFP): 3064 vs exercise-adjusted 2891 (base 2360 + 531 bike); +173 Over. P107/C376/F144. Protein 38 g short of the 145 goal; fat 47 g over the 97 goal; snacks 140 kcal (Gatorade Frost); diary not marked complete.",
       "workoutNotes": "Indoor Rouvy (IM CA) on the Wahoo/Kickr; 8:20 AM ET; Garmin \u201cLTHR Field Test - Bike (Friel 20 - IM CA rouvy\u201d, activity 25300407631; 1:01:09 / 19.51 mi @ 19.1 mph; avg/max HR 132/154; 117 W avg, 136 W NP (Rouvy); cadence not recorded; 531 cal; Garmin TE 4.9 (Lactate Threshold), workout compliance 100, RPE 90, feel 75. 102% of the planned 60 (cool-down ran 21:08). Started at 8:20 rather than the planned 6:30. Structure (as planned, not a 30-min TT): 20:00 warm-up (5.63 mi @ 16.9 mph, avg/max HR 115/128, 87 W), 20:00 time trial (7.62 mi @ 22.9 mph, avg/max HR 149/154, 171 W avg, 172 W NP), then 21:08 cool-down (6.26 mi @ 17.8 mph, avg/max HR 131/154, 93 W). Garmin interval splits confirmed INTERVAL_WARMUP / INTERVAL_ACTIVE / INTERVAL_COOLDOWN. BIKE LTHR = 142 bpm (planned Friel 20-min protocol: average HR of the 20-min effort 149.2 \u00d7 0.95 = 141.8). The classic 30-min TT / last-20-min method was not used because this test was written and executed as a 20-min steady max effort. Data quality: 1 Hz HR and Wahoo power were continuous through the TT (no dropouts; largest 1-s HR change 2 bpm; no zero-power samples). Pacing: first 10 min 175 W @ HR 147 vs last 10 min 167 W @ HR 151 \u2014 power faded about 8 W, HR drifted up 4 bpm. The first 5 min opened hot (187 W, including a 309 W spike in the first seconds; HR climbed from 123 to 152), then settled 163\u2013168 W with HR 148\u2013152. Bike HR zones (Friel cycling, LTHR 142): Z1 <115 (<81%); Z2 115\u2013127 (81\u201389%); Z3 128\u2013132 (90\u201393%); Z4 133\u2013141 (94\u201399%); Z5a 142\u2013145 (100\u2013102%); Z5b 146\u2013151 (103\u2013106%); Z5c 152+ (>106%). Garmin device zones NOT changed. Run LTHR remains 155 (different sport). Easy-ride implication: future Z2 bikes should sit at about 115\u2013127 bpm. Progress (first bike LTHR test of the build, no earlier threshold test to compare): best 20-min power from earlier same-source Rouvy easy rides was 113 W on Nov 19 (60 min easy, 107 W avg, HR 123/145), then 109 W on Nov 4 (55 min, 107 W, HR 128/138) and Nov 11 (60 min, 105 W, HR 122/172). Today\u2019s 20-min 171 W is +58 W vs that Nov 19 best 20, with TT avg HR 149 about 26 bpm above Nov 19\u2019s overall avg and 4 bpm above that day\u2019s max. vs Nov 28 step-back long 90.5 min @ 92 W, HR 114/127: this was a shorter, much harder test ride (20-min power +88 W vs that day\u2019s best 20 of 83 W; overall avg HR +18). vs Nov 25 midweek easy 50 min @ 103 W, HR 115/133: 20-min power +64 W vs that day\u2019s 107 W best 20, avg HR +17 overall. Power not compared to the Nov 14 gym bike (no power) or to pre-Nov 4 indoor sources. This was the first sustained threshold bike effort of the build, not a like-for-like easy-day comparison.",
       "sessions": [
         {
