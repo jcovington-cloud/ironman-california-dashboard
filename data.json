@@ -14,7 +14,7 @@
     "overUnderTolerance": 50,
     "currentPhase": "Base 1",
     "timezone": "America/New_York",
-    "lastUpdated": "2026-12-07T08:24:54-05:00",
+    "lastUpdated": "2026-12-07T09:24:20-05:00",
     "sources": [
       "Garmin",
       "MyFitnessPal",
@@ -234,12 +234,12 @@
     "weightCurrentLb": 245.2,
     "sessionsNote": "Each day keeps one workouts[] row for plan + MFP nutrition. All Garmin activities for that day go in sessions[]. Legacy garmin* fields = primary/planned activity. Future refreshes MUST preserve every Garmin session for a day \u2014 never bury extras only in workoutNotes.",
     "lastRefresh": {
-      "routine": "Defer December swims to January 2027",
+      "routine": "Replace Dec 11/18/25 rest days with 30-min easy runs",
       "slot": "morning",
       "date": "2026-12-07",
       "materialChange": true,
-      "notes": "Removed Dec 9, 11, 16, 18, 23, and 25 scheduled Bow Creek swims from the plan and calendar. Swimming starts January 2027; optional unscheduled December pool swims will be logged if completed.",
-      "iso": "2026-12-07T08:24:54-05:00"
+      "notes": "Fri Dec 11, 18, and 25 changed from rest (after swim deferral) to planned 30-min easy runs, 6:00\u20136:30 AM ET, conversational Z1\u2013Z2, HR \u2264139.",
+      "iso": "2026-12-07T09:24:20-05:00"
     },
     "poolSchedule": {
       "checked": "2026-12-07",
@@ -3832,9 +3832,9 @@
     {
       "date": "2026-12-11",
       "day": "Fri",
-      "plannedSession": "Rest (swim deferred to January 2027)",
-      "plannedMinutes": 0,
-      "plannedSport": "Rest",
+      "plannedSession": "Run 30 min easy",
+      "plannedMinutes": 30,
+      "plannedSport": "Run",
       "garminActivity": null,
       "garminMinutes": null,
       "garminDistance": null,
@@ -3849,7 +3849,7 @@
       "carbs": null,
       "fat": null,
       "nutritionNotes": "Base 1 week 2 (load) (Friel)",
-      "workoutNotes": "No planned session \u2014 the Bow Creek swim was taken off the calendar (swimming starts January 2027). Optional unscheduled pool swim is fine and will be logged if you go.",
+      "workoutNotes": "6:00 AM ET \u00b7 Base 1 week 2 (load) \u2014 easy 30 min run, conversational Z1\u2013Z2, HR \u2264139 (run LTHR 155; Z2 132\u2013139). Optional unscheduled pool swim is fine and will be logged if you go.",
       "sessions": []
     },
     {
@@ -3993,9 +3993,9 @@
     {
       "date": "2026-12-18",
       "day": "Fri",
-      "plannedSession": "Rest (swim deferred to January 2027)",
-      "plannedMinutes": 0,
-      "plannedSport": "Rest",
+      "plannedSession": "Run 30 min easy",
+      "plannedMinutes": 30,
+      "plannedSport": "Run",
       "garminActivity": null,
       "garminMinutes": null,
       "garminDistance": null,
@@ -4010,7 +4010,7 @@
       "carbs": null,
       "fat": null,
       "nutritionNotes": "Base 1 week 3 (recovery week) (Friel)",
-      "workoutNotes": "No planned session \u2014 the Bow Creek swim was taken off the calendar (swimming starts January 2027). Optional unscheduled pool swim is fine and will be logged if you go.",
+      "workoutNotes": "6:00 AM ET \u00b7 Base 1 week 3 (recovery week) \u2014 easy 30 min run, conversational Z1\u2013Z2, HR \u2264139 (run LTHR 155; Z2 132\u2013139). Optional unscheduled pool swim is fine and will be logged if you go.",
       "sessions": []
     },
     {
@@ -4154,9 +4154,9 @@
     {
       "date": "2026-12-25",
       "day": "Fri",
-      "plannedSession": "Christmas \u2014 no planned session (swim deferred to January 2027)",
-      "plannedMinutes": 0,
-      "plannedSport": "Rest",
+      "plannedSession": "Run 30 min easy",
+      "plannedMinutes": 30,
+      "plannedSport": "Run",
       "garminActivity": null,
       "garminMinutes": null,
       "garminDistance": null,
@@ -4171,7 +4171,7 @@
       "carbs": null,
       "fat": null,
       "nutritionNotes": "Base 1 week 4 (load) (Friel)",
-      "workoutNotes": "Christmas \u2014 no planned session. The optional Bow Creek swim was taken off the calendar (swimming starts January 2027). Optional unscheduled pool swim is fine if the pool is open; skip guilt-free.",
+      "workoutNotes": "6:00 AM ET \u00b7 Base 1 week 4 (load) \u2014 Christmas. Easy 30 min run, conversational Z1\u2013Z2, HR \u2264139 (run LTHR 155; Z2 132\u2013139). Optional unscheduled pool swim is fine if the pool is open and will be logged if you go.",
       "sessions": []
     },
     {
