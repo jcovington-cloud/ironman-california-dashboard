@@ -14,7 +14,7 @@
     "overUnderTolerance": 50,
     "currentPhase": "Base 1",
     "timezone": "America/New_York",
-    "lastUpdated": "2026-12-07T07:12:33-05:00",
+    "lastUpdated": "2026-12-07T08:24:54-05:00",
     "sources": [
       "Garmin",
       "MyFitnessPal",
@@ -35,7 +35,7 @@
         "name": "Base 1",
         "start": "2026-11-30",
         "end": "2027-01-10",
-        "description": "Friel Base 1: Nov 30 test week (Dec 1 run LTHR, Dec 5 bike LTHR). Z1\u2013Z2 aerobic endurance, 2\u00d7 weekly Anatomical Adaptation strength, add a 2nd weekly swim (Wed midday). 2 load + 1 recovery (recovery Dec 14\u201320, Jan 4\u201310). End targets: long ride 2:15, long run 1:35, 1,000 yd continuous swim."
+        "description": "Friel Base 1: Nov 30 test week (Dec 1 run LTHR, Dec 5 bike LTHR). Z1\u2013Z2 aerobic endurance, 2\u00d7 weekly Anatomical Adaptation strength, add a 2nd weekly swim (Wed midday). 2 load + 1 recovery (recovery Dec 14\u201320, Jan 4\u201310). End targets: long ride 2:15, long run 1:35, 1,000 yd continuous swim. December 2026 scheduled swims deferred; swimming resumes January 2027 (optional unscheduled December pool visits OK)."
       },
       {
         "id": "base2",
@@ -234,12 +234,12 @@
     "weightCurrentLb": 245.2,
     "sessionsNote": "Each day keeps one workouts[] row for plan + MFP nutrition. All Garmin activities for that day go in sessions[]. Legacy garmin* fields = primary/planned activity. Future refreshes MUST preserve every Garmin session for a day \u2014 never bury extras only in workoutNotes.",
     "lastRefresh": {
-      "routine": "Dec 7 Monday weigh-in",
+      "routine": "Defer December swims to January 2027",
       "slot": "morning",
       "date": "2026-12-07",
       "materialChange": true,
-      "notes": "Monday weigh-in 245.2 lb (\u22121.8 vs 247 Nov 30; \u22123.8 vs 249 baseline; 15.2 to 230 goal).",
-      "iso": "2026-12-07T07:12:33-05:00"
+      "notes": "Removed Dec 9, 11, 16, 18, 23, and 25 scheduled Bow Creek swims from the plan and calendar. Swimming starts January 2027; optional unscheduled December pool swims will be logged if completed.",
+      "iso": "2026-12-07T08:24:54-05:00"
     },
     "poolSchedule": {
       "checked": "2026-12-07",
@@ -248,7 +248,8 @@
       "lapSwim": "Mon-Thu 6am-2:30pm (Mon/Wed also 8-9pm; Tue/Thu 8:30-9pm); Fri 6-8:10am + 9:20am-2:30pm + 5:15-8pm; Sat 9am-1pm (2 lanes) + 1-5pm (1 lane); Sun 11am-1pm (2) + 1-5pm (1)",
       "openSwim": "Mon/Wed 9:30am-5pm + 8-9pm; Tue/Thu 9:30am-2:30pm + 8-9pm; Fri 9:30am-6pm + 7-8pm; Sat/Sun 11am-5pm",
       "blocks": "High school swim practice 2:30-5:30pm Mon-Fri (limited laps/space); Swim League 5:30-8:30pm Tue/Thu; Mon/Wed 5:15-8pm lessons in lap pool. Closures: Thu Dec 24 pool open 6am-12pm only; Thu Dec 31 open 6am-5pm. No Dec 25 hours posted - confirm before going.",
-      "plannedSwims": "Wed Dec 9, Fri Dec 11, Wed Dec 16, Fri Dec 18, Wed Dec 23 (all 10:30am) fall inside midday lap swim: no conflicts. Fri Dec 25 optional swim: no holiday hours posted, call/check Bow Creek first."
+      "plannedSwims": "None scheduled in December \u2014 swimming starts January 2027. Optional unscheduled pool visits are fine and will be logged if completed. Hours below are for reference if Jon goes.",
+      "note": "Scheduled December Bow Creek swims were removed from the Training Calendar on Dec 7, 2026 at Jon's request. Swimming resumes after Jan 1, 2027."
     },
     "raceStart": "2027-11-14T07:20:00-06:00",
     "primaryRace": {
@@ -303,7 +304,7 @@
       "note": "IRONMAN/Visit Sacramento host agreement runs through 2028.",
       "url": "https://www.ironman.com/races/im-california"
     },
-    "planNote": "Waco 70.3 phase plan applied 2026-11-17 (2:1 load/recovery cycles). Draft: /workspace/waco-plan-draft.md",
+    "planNote": "Waco 70.3 phase plan applied 2026-11-17 (2:1 load/recovery cycles). Draft: /workspace/waco-plan-draft.md Swimming starts January 2027 (Jon, Dec 7): December calendar swims removed. Optional unscheduled pool swims in December will be logged if he does them.",
     "runLTHR": {
       "bpm": 155,
       "date": "2026-12-02",
@@ -3785,9 +3786,9 @@
     {
       "date": "2026-12-09",
       "day": "Wed",
-      "plannedSession": "Bike 60 min Z2 + spin-ups + Swim 25\u201330 min @ Bow Creek",
-      "plannedMinutes": 90,
-      "plannedSport": "Bike + Swim",
+      "plannedSession": "Bike 60 min Z2 + spin-ups",
+      "plannedMinutes": 60,
+      "plannedSport": "Bike",
       "garminActivity": null,
       "garminMinutes": null,
       "garminDistance": null,
@@ -3802,7 +3803,7 @@
       "carbs": null,
       "fat": null,
       "nutritionNotes": "Base 1 week 2 (load) (Friel)",
-      "workoutNotes": "5:30 AM ET \u00b7 Base 1 week 2 (load) \u2014 aerobic endurance + pedaling skill: 4 x 1-min high-cadence spin-ups (easy gear, smooth), full recoveries. Zone 2 by HR zones set from Dec 1/5 tests. \u00b7 + 10:30 AM ET swim @ Bow Creek (2nd weekly swim, Waco plan): technique drills + easy swimming. Prefer lap lanes (Wed lap 6 a.m.\u20132:30 p.m., open 9:30 a.m.\u20135 p.m. on Nov schedule). December PDF not posted yet \u2014 confirm hours.",
+      "workoutNotes": "5:30 AM ET \u00b7 Base 1 week 2 (load) \u2014 aerobic endurance + pedaling skill: 4 x 1-min high-cadence spin-ups (easy gear, smooth), full recoveries. Zone 2 by HR zones set from Dec 1/5 tests.",
       "sessions": []
     },
     {
@@ -3831,9 +3832,9 @@
     {
       "date": "2026-12-11",
       "day": "Fri",
-      "plannedSession": "Swim 35 min @ Bow Creek",
-      "plannedMinutes": 35,
-      "plannedSport": "Swim",
+      "plannedSession": "Rest (swim deferred to January 2027)",
+      "plannedMinutes": 0,
+      "plannedSport": "Rest",
       "garminActivity": null,
       "garminMinutes": null,
       "garminDistance": null,
@@ -3848,7 +3849,7 @@
       "carbs": null,
       "fat": null,
       "nutritionNotes": "Base 1 week 2 (load) (Friel)",
-      "workoutNotes": "10:30 AM ET \u00b7 Base 1 week 2 (load) \u2014 technique drills + easy swimming. Prefer lap lanes. Confirm the December Bow Creek pool schedule before going.",
+      "workoutNotes": "No planned session \u2014 the Bow Creek swim was taken off the calendar (swimming starts January 2027). Optional unscheduled pool swim is fine and will be logged if you go.",
       "sessions": []
     },
     {
@@ -3946,9 +3947,9 @@
     {
       "date": "2026-12-16",
       "day": "Wed",
-      "plannedSession": "Bike 45 min easy + Swim 25 min easy @ Bow Creek",
-      "plannedMinutes": 70,
-      "plannedSport": "Bike + Swim",
+      "plannedSession": "Bike 45 min easy",
+      "plannedMinutes": 45,
+      "plannedSport": "Bike",
       "garminActivity": null,
       "garminMinutes": null,
       "garminDistance": null,
@@ -3963,7 +3964,7 @@
       "carbs": null,
       "fat": null,
       "nutritionNotes": "Base 1 week 3 (recovery week) (Friel)",
-      "workoutNotes": "5:30 AM ET \u00b7 Base 1 week 3 (recovery week) \u2014 easy spin. Zone 2 by HR zones set from Dec 1/5 tests (stay low Z1\u2013Z2). \u00b7 + 10:30 AM ET swim @ Bow Creek (2nd weekly swim, Waco plan): easy swimming, light drills. Prefer lap lanes (Wed lap 6 a.m.\u20132:30 p.m., open 9:30 a.m.\u20135 p.m. on Nov schedule). December PDF not posted yet \u2014 confirm hours.",
+      "workoutNotes": "5:30 AM ET \u00b7 Base 1 week 3 (recovery week) \u2014 easy spin. Zone 2 by HR zones set from Dec 1/5 tests (stay low Z1\u2013Z2).",
       "sessions": []
     },
     {
@@ -3992,9 +3993,9 @@
     {
       "date": "2026-12-18",
       "day": "Fri",
-      "plannedSession": "Swim 30 min easy @ Bow Creek",
-      "plannedMinutes": 30,
-      "plannedSport": "Swim",
+      "plannedSession": "Rest (swim deferred to January 2027)",
+      "plannedMinutes": 0,
+      "plannedSport": "Rest",
       "garminActivity": null,
       "garminMinutes": null,
       "garminDistance": null,
@@ -4009,7 +4010,7 @@
       "carbs": null,
       "fat": null,
       "nutritionNotes": "Base 1 week 3 (recovery week) (Friel)",
-      "workoutNotes": "10:30 AM ET \u00b7 Base 1 week 3 (recovery week) \u2014 easy swimming, light drills. Prefer lap lanes. Confirm the December Bow Creek pool schedule before going.",
+      "workoutNotes": "No planned session \u2014 the Bow Creek swim was taken off the calendar (swimming starts January 2027). Optional unscheduled pool swim is fine and will be logged if you go.",
       "sessions": []
     },
     {
@@ -4107,9 +4108,9 @@
     {
       "date": "2026-12-23",
       "day": "Wed",
-      "plannedSession": "Bike 65 min Z2 + spin-ups + Swim 25\u201330 min @ Bow Creek",
-      "plannedMinutes": 95,
-      "plannedSport": "Bike + Swim",
+      "plannedSession": "Bike 65 min Z2 + spin-ups",
+      "plannedMinutes": 65,
+      "plannedSport": "Bike",
       "garminActivity": null,
       "garminMinutes": null,
       "garminDistance": null,
@@ -4124,7 +4125,7 @@
       "carbs": null,
       "fat": null,
       "nutritionNotes": "Base 1 week 4 (load) (Friel)",
-      "workoutNotes": "5:30 AM ET \u00b7 Base 1 week 4 (load) \u2014 aerobic endurance + pedaling skill: 4 x 1-min high-cadence spin-ups, full recoveries. Zone 2 by HR zones set from Dec 1/5 tests. \u00b7 + 10:30 AM ET swim @ Bow Creek (2nd weekly swim, Waco plan): technique drills + easy swimming. Prefer lap lanes (Wed lap 6 a.m.\u20132:30 p.m., open 9:30 a.m.\u20135 p.m. on Nov schedule). December PDF not posted yet \u2014 confirm hours. Possible holiday hours.",
+      "workoutNotes": "5:30 AM ET \u00b7 Base 1 week 4 (load) \u2014 aerobic endurance + pedaling skill: 4 x 1-min high-cadence spin-ups, full recoveries. Zone 2 by HR zones set from Dec 1/5 tests.",
       "sessions": []
     },
     {
@@ -4153,9 +4154,9 @@
     {
       "date": "2026-12-25",
       "day": "Fri",
-      "plannedSession": "Swim 35 (optional \u2013 Christmas, check Bow Creek holiday hours)",
-      "plannedMinutes": 35,
-      "plannedSport": "Swim",
+      "plannedSession": "Christmas \u2014 no planned session (swim deferred to January 2027)",
+      "plannedMinutes": 0,
+      "plannedSport": "Rest",
       "garminActivity": null,
       "garminMinutes": null,
       "garminDistance": null,
@@ -4170,7 +4171,7 @@
       "carbs": null,
       "fat": null,
       "nutritionNotes": "Base 1 week 4 (load) (Friel)",
-      "workoutNotes": "10:30 AM ET \u00b7 Base 1 week 4 (load) \u2014 optional on Christmas. Technique drills + easy swimming. Bow Creek is likely closed or on holiday hours; check before going. Skip guilt-free. Zone 2 by HR zones set from Dec 1/5 tests.",
+      "workoutNotes": "Christmas \u2014 no planned session. The optional Bow Creek swim was taken off the calendar (swimming starts January 2027). Optional unscheduled pool swim is fine if the pool is open; skip guilt-free.",
       "sessions": []
     },
     {
