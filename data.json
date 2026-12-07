@@ -14,7 +14,7 @@
     "overUnderTolerance": 50,
     "currentPhase": "Base 1",
     "timezone": "America/New_York",
-    "lastUpdated": "2026-12-07T07:06:02-05:00",
+    "lastUpdated": "2026-12-07T07:12:33-05:00",
     "sources": [
       "Garmin",
       "MyFitnessPal",
@@ -224,17 +224,22 @@
         "date": "2026-11-30",
         "lb": 247,
         "note": "Monday weigh-in (+1.4 lb vs Nov 23)"
+      },
+      {
+        "date": "2026-12-07",
+        "lb": 245.2,
+        "note": "Monday weigh-in (\u22121.8 lb vs Nov 30)"
       }
     ],
-    "weightCurrentLb": 247,
+    "weightCurrentLb": 245.2,
     "sessionsNote": "Each day keeps one workouts[] row for plan + MFP nutrition. All Garmin activities for that day go in sessions[]. Legacy garmin* fields = primary/planned activity. Future refreshes MUST preserve every Garmin session for a day \u2014 never bury extras only in workoutNotes.",
     "lastRefresh": {
-      "routine": "Dec 7 strength + bonus cardio log",
+      "routine": "Dec 7 Monday weigh-in",
       "slot": "morning",
       "date": "2026-12-07",
       "materialChange": true,
-      "notes": "Logged Dec 7 AA strength 0:30:17 (HR 97/129, 101%) plus unplanned extra easy VB run 0:31:45 / 2.13 mi @ 14:56, HR 120/128. No Dec 7 weigh-in found. MFP pending nightly sync.",
-      "iso": "2026-12-07T07:06:02-05:00"
+      "notes": "Monday weigh-in 245.2 lb (\u22121.8 vs 247 Nov 30; \u22123.8 vs 249 baseline; 15.2 to 230 goal).",
+      "iso": "2026-12-07T07:12:33-05:00"
     },
     "poolSchedule": {
       "checked": "2026-12-07",
@@ -3719,8 +3724,8 @@
       "protein": null,
       "carbs": null,
       "fat": null,
-      "nutritionNotes": "Base 1 week 2 (load) (Friel). MFP numbers pending the nightly sync. Monday weigh-in not logged yet.",
-      "workoutNotes": "Two sessions: planned Strength 30 min (Anatomical Adaptation), then extra easy outdoor cardio. Base 1 week 2 (load). Completion 101% is of the planned 30-min strength; the run is a bonus, not part of that percentage. Monday weigh-in was due, but no Dec 7 weight is in Garmin, the Daily Log, or the dashboard yet (last logged weigh-in is 247 lb on Nov 30). Base 1 week 2 (load). Strength 5:58 AM ET; Garmin \u201cStrength\u201d, activity 25318734125; 0:30:17; avg/max HR 97/129; 178 cal; 101% of the planned 30. Started at 5:58 rather than the planned 5:30. HR mostly stayed in the 80s\u2013110s (all of it in Z1, \u2264131 under run LTHR 155), with a brief 129 in the first ~15 s, then it settled. Garmin only logged 1 set and 7 reps; it often under-counts AA/core work, so that list isn\u2019t the full session. vs Mon Nov 30 same AA strength 0:30:21, HR 95/144, 173 cal: 4 s shorter, avg HR +2, max \u221215, +5 cal \u2014 same duration, a little more controlled at the top. vs Thu Dec 3 15-min core after strides (HR 113/134, 132 cal): today was the standalone 30-min AA lift, not a like-for-like match (that day was shorter and came right after strides). Extra easy outdoor cardio 6:29 AM ET (unplanned bonus, started about a minute after strength ended); Garmin \u201cVirginia Beach Running\u201d, activity 25319088431; 0:31:45 / 2.13 mi @ 14:56/mi; avg/max HR 120/128; cadence 136 spm; 311 cal; TE 1.6 (Recovery), RPE 40, feel 50 (running power not used). GPS track present (flat, +10/\u221212 m), so pace is compared. 100% of the time in Z1 (\u2264131; max 128 is still Z1). Mile splits: 15:10 (HR 118/125), 14:50 (122/128), then 0.13 mi leftover @ 14:00 (HR 123/126). Garmin\u2019s run/walk detector tagged most of it as walking (about 2.03 of 2.13 mi), but GPS pace was a steady 14\u201316 min/mi with almost no walking-pace stretches, so this was a continuous easy jog/shuffle after strength, not a stroll. vs Mon Nov 30 same post-strength bonus VB cardio 0:23:51 / 1.54 mi @ 15:27/mi, HR 112/125: +7:54, +0.59 mi, 31 s/mi faster, avg HR +8, max +3 \u2014 same kind of easy spin, a bit longer and slightly quicker, still mid Z1. vs Sun Dec 6 long easy VB 1:32:20 / 6.31 mi @ 14:38/mi, HR 120/143: 1:00:35 shorter, \u22124.18 mi, 18 s/mi slower, same avg HR, max \u221215 \u2014 same mid-Z1 average on a much shorter recovery jog. vs Nov 27 extra easy VB 0:44:30 / 3.05 mi @ 14:37/mi, HR 121/129: 12:45 shorter, \u22120.92 mi, 19 s/mi slower, avg HR \u22121, max \u22121. vs Nov 1 easy VB 0:49:24 / 3.37 mi @ 14:39/mi, HR 114/126: 17:39 shorter, \u22121.24 mi, 17 s/mi slower, avg HR +6, max +2.",
+      "nutritionNotes": "Base 1 week 2 (load) (Friel). MFP numbers pending the nightly sync. Weigh-in 245.2 lb (prev 247 Nov 30; baseline 249, total loss 3.8 lb; \u22121.8 vs last week).",
+      "workoutNotes": "Two sessions: planned Strength 30 min (Anatomical Adaptation), then extra easy outdoor cardio. Base 1 week 2 (load). Completion 101% is of the planned 30-min strength; the run is a bonus, not part of that percentage. Base 1 week 2 (load). Strength 5:58 AM ET; Garmin \u201cStrength\u201d, activity 25318734125; 0:30:17; avg/max HR 97/129; 178 cal; 101% of the planned 30. Started at 5:58 rather than the planned 5:30. HR mostly stayed in the 80s\u2013110s (all of it in Z1, \u2264131 under run LTHR 155), with a brief 129 in the first ~15 s, then it settled. Garmin only logged 1 set and 7 reps; it often under-counts AA/core work, so that list isn\u2019t the full session. vs Mon Nov 30 same AA strength 0:30:21, HR 95/144, 173 cal: 4 s shorter, avg HR +2, max \u221215, +5 cal \u2014 same duration, a little more controlled at the top. vs Thu Dec 3 15-min core after strides (HR 113/134, 132 cal): today was the standalone 30-min AA lift, not a like-for-like match (that day was shorter and came right after strides). Extra easy outdoor cardio 6:29 AM ET (unplanned bonus, started about a minute after strength ended); Garmin \u201cVirginia Beach Running\u201d, activity 25319088431; 0:31:45 / 2.13 mi @ 14:56/mi; avg/max HR 120/128; cadence 136 spm; 311 cal; TE 1.6 (Recovery), RPE 40, feel 50 (running power not used). GPS track present (flat, +10/\u221212 m), so pace is compared. 100% of the time in Z1 (\u2264131; max 128 is still Z1). Mile splits: 15:10 (HR 118/125), 14:50 (122/128), then 0.13 mi leftover @ 14:00 (HR 123/126). Garmin\u2019s run/walk detector tagged most of it as walking (about 2.03 of 2.13 mi), but GPS pace was a steady 14\u201316 min/mi with almost no walking-pace stretches, so this was a continuous easy jog/shuffle after strength, not a stroll. vs Mon Nov 30 same post-strength bonus VB cardio 0:23:51 / 1.54 mi @ 15:27/mi, HR 112/125: +7:54, +0.59 mi, 31 s/mi faster, avg HR +8, max +3 \u2014 same kind of easy spin, a bit longer and slightly quicker, still mid Z1. vs Sun Dec 6 long easy VB 1:32:20 / 6.31 mi @ 14:38/mi, HR 120/143: 1:00:35 shorter, \u22124.18 mi, 18 s/mi slower, same avg HR, max \u221215 \u2014 same mid-Z1 average on a much shorter recovery jog. vs Nov 27 extra easy VB 0:44:30 / 3.05 mi @ 14:37/mi, HR 121/129: 12:45 shorter, \u22120.92 mi, 19 s/mi slower, avg HR \u22121, max \u22121. vs Nov 1 easy VB 0:49:24 / 3.37 mi @ 14:39/mi, HR 114/126: 17:39 shorter, \u22121.24 mi, 17 s/mi slower, avg HR +6, max +2. Weigh-in 245.2 lb (prev 247 Nov 30; baseline 249, total loss 3.8 lb; \u22121.8 vs last week).",
       "sessions": [
         {
           "sport": "Strength",
