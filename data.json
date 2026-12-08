@@ -14,7 +14,7 @@
     "overUnderTolerance": 50,
     "currentPhase": "Base 1",
     "timezone": "America/New_York",
-    "lastUpdated": "2026-12-07T23:41:22-05:00",
+    "lastUpdated": "2026-12-08T07:05:03-05:00",
     "sources": [
       "Garmin",
       "MyFitnessPal",
@@ -234,12 +234,12 @@
     "weightCurrentLb": 245.2,
     "sessionsNote": "Each day keeps one workouts[] row for plan + MFP nutrition. All Garmin activities for that day go in sessions[]. Legacy garmin* fields = primary/planned activity. Future refreshes MUST preserve every Garmin session for a day \u2014 never bury extras only in workoutNotes.",
     "lastRefresh": {
-      "routine": "Nightly MFP final numbers",
-      "slot": "nightly",
-      "date": "2026-12-07",
+      "routine": "Log Dec 8 run",
+      "slot": "morning",
+      "date": "2026-12-08",
       "materialChange": true,
-      "notes": "Final (nightly MFP): 2431 vs exercise-adjusted 2849 (base 2360 + 489 strength and easy outdoor); -418 Under. P125/C169/F142.",
-      "iso": "2026-12-07T23:41:22-05:00"
+      "notes": "Logged Tue Dec 8 outdoor VB run 1:00:29 / 4.66 mi @ 12:59/mi, HR 144/158. Planned 60 min Z2; duration 101%, intensity above Z2 (avg HR 144 Z3; miles 2\u20134 Z4). MFP left empty.",
+      "iso": "2026-12-08T07:05:03-05:00"
     },
     "poolSchedule": {
       "checked": "2026-12-07",
@@ -3766,12 +3766,12 @@
       "plannedSession": "Run 60 min Z2",
       "plannedMinutes": 60,
       "plannedSport": "Run",
-      "garminActivity": null,
-      "garminMinutes": null,
-      "garminDistance": null,
-      "garminPace": null,
-      "workoutStatus": "Planned",
-      "workoutCompletionPct": null,
+      "garminActivity": "Running",
+      "garminMinutes": 60.5,
+      "garminDistance": 4.66,
+      "garminPace": "12:59/mi",
+      "workoutStatus": "Completed",
+      "workoutCompletionPct": 101,
       "plannedCalories": null,
       "mfpCalories": null,
       "calorieDelta": null,
@@ -3780,8 +3780,24 @@
       "carbs": null,
       "fat": null,
       "nutritionNotes": "Base 1 week 2 (load) (Friel)",
-      "workoutNotes": "5:30 AM ET \u00b7 Base 1 week 2 (load) \u2014 aerobic endurance. Zone 2 by HR zones set from Dec 1/5 tests.",
-      "sessions": []
+      "workoutNotes": "Outdoor Virginia Beach; 5:57 AM ET; Garmin \u201cVirginia Beach Running\u201d, activity 25330224837; fenix 8; GPS present. 1:00:29 (moving 1:00:28) / 4.66 mi @ 12:59/mi (best 10:54/mi); avg/max HR 144/158; cadence 166 spm; 725 cal total (623 active); elevation +39/\u221246 ft; avg temp 71.9\u00b0F; run/walk 58:15 running, 2:14 walking; Garmin TE Tempo / High Aerobic, aerobic 2.9, load 67; felt Strong, RPE 6/10 (running power was recorded, not used). 101% of the planned 60 min (1:00:29). Started at 5:57 rather than the planned 5:30. Planned: Run 60 min Z2. Mile laps (time, pace, avg/max HR): 1 13:57 @ 13:57 (126/150); 2 12:30 @ 12:30 (151/154); 3 12:38 @ 12:38 (152/155); 4 12:59 @ 12:59 (147/155); 5 0.66 mi in 8:24.7 @ 12:46 (148/158). Mile 1 was the easy warmup (avg HR 126, Z1), then miles 2\u20135 settled into a quicker, harder effort. Friel run zones from LTHR 155: Z1 \u2264131, Z2 132\u2013139, Z3 140\u2013146, Z4 147\u2013154, Z5a 155\u2013159, Z5b 160\u2013164, Z5c 165+. Avg HR 144 is Z3. Laps 2\u20134 averaged 151, 152, and 147 \u2014 all Z4. Lap 5 avg 148 is Z4; max 158 is Z5a. Garmin\u2019s displayed zones (device settings, close to Friel except Garmin Z2 starts at 131): Z5 >154 2:32 (4%), Z4 147\u2013154 38:22 (63%), Z3 140\u2013146 3:56 (6%), Z2 131\u2013139 5:02 (8%), Z1 102\u2013130 10:02 (16%). So most of the run sat in Z4, not the planned Z2. Progress: harder than the planned Z2, and HR shows it more clearly than pace. vs Wed Dec 2 run LTHR test, same 4.66 mi, outdoor VB 57:48 @ 12:25/mi, HR 143/167: today +2:41, 34 s/mi slower, avg HR +1, max \u22129. That test was not a steady run \u2014 15:00 warmup (HR 128), 30:00 TT at 11:18/mi (avg/max HR 152/167), then a 12:48 cooldown \u2014 so the similar average HR hides a different shape: today\u2019s working miles were slower than that TT but at similar HR (151\u2013152). vs Sun Nov 29 step-back 70 min VB 1:11:31 / 5.5 mi @ 13:00/mi, HR 138/160: pace almost the same (12:59 vs 13:00), avg HR +6, max \u22122 \u2014 Nov 29\u2019s 138 was Z2; today\u2019s 144 is Z3. vs Fri Nov 27 extra easy VB 0:44:30 / 3.05 mi @ 14:37/mi, HR 121/129: +15:59, +1.61 mi, 1:38/mi faster, avg HR +23, max +29. vs Sun Dec 6 long easy VB 1:32:20 / 6.31 mi @ 14:38/mi, HR 120/143: 31:51 shorter, \u22121.65 mi, 1:39/mi faster, avg HR +24, max +15 \u2014 Dec 6 was 96% Z1. vs Mon Dec 7 bonus easy jog 0:31:45 / 2.13 mi @ 14:56/mi, HR 120/128: +28:44, +2.53 mi, 1:57/mi faster, avg HR +24, max +30. Dec 3 strides had no GPS, so pace is not compared; avg/max HR 130/160 vs today\u2019s 144/158. Pace 12:59/mi is quicker than the recent easy runs (~14:37\u201314:56) but matches Nov 29\u2019s Z2-average long run, so pace alone does not show a threshold effort. The ~72\u00b0F morning is warm for December (Dec 2 was about 63\u00b0F / 17\u00b0C; Dec 6 about 68\u00b0F / 20\u00b0C) and can raise HR at a given pace, but it does not make this a Z2 session. Mostly continuous running (2:14 walking). Felt Strong, RPE 6/10. No warning sign.",
+      "sessions": [
+        {
+          "sport": "Run",
+          "activity": "Running (Virginia Beach)",
+          "minutes": 60.5,
+          "distanceMi": 4.66,
+          "pace": "12:59/mi",
+          "startEt": "05:57",
+          "planned": true,
+          "completionPct": 101,
+          "notes": "Outdoor Virginia Beach; 5:57 AM ET; Garmin \u201cVirginia Beach Running\u201d, activity 25330224837; fenix 8; GPS present. 1:00:29 (moving 1:00:28) / 4.66 mi @ 12:59/mi (best 10:54/mi); avg/max HR 144/158; cadence 166 spm; 725 cal total (623 active); elevation +39/\u221246 ft; avg temp 71.9\u00b0F; run/walk 58:15 running, 2:14 walking; Garmin TE Tempo / High Aerobic, aerobic 2.9, load 67; felt Strong, RPE 6/10 (running power was recorded, not used). 101% of the planned 60 min (1:00:29). Started at 5:57 rather than the planned 5:30. Planned: Run 60 min Z2. Mile laps (time, pace, avg/max HR): 1 13:57 @ 13:57 (126/150); 2 12:30 @ 12:30 (151/154); 3 12:38 @ 12:38 (152/155); 4 12:59 @ 12:59 (147/155); 5 0.66 mi in 8:24.7 @ 12:46 (148/158). Mile 1 was the easy warmup (avg HR 126, Z1), then miles 2\u20135 settled into a quicker, harder effort. Friel run zones from LTHR 155: Z1 \u2264131, Z2 132\u2013139, Z3 140\u2013146, Z4 147\u2013154, Z5a 155\u2013159, Z5b 160\u2013164, Z5c 165+. Avg HR 144 is Z3. Laps 2\u20134 averaged 151, 152, and 147 \u2014 all Z4. Lap 5 avg 148 is Z4; max 158 is Z5a. Garmin\u2019s displayed zones (device settings, close to Friel except Garmin Z2 starts at 131): Z5 >154 2:32 (4%), Z4 147\u2013154 38:22 (63%), Z3 140\u2013146 3:56 (6%), Z2 131\u2013139 5:02 (8%), Z1 102\u2013130 10:02 (16%). So most of the run sat in Z4, not the planned Z2. Progress: harder than the planned Z2, and HR shows it more clearly than pace. vs Wed Dec 2 run LTHR test, same 4.66 mi, outdoor VB 57:48 @ 12:25/mi, HR 143/167: today +2:41, 34 s/mi slower, avg HR +1, max \u22129. That test was not a steady run \u2014 15:00 warmup (HR 128), 30:00 TT at 11:18/mi (avg/max HR 152/167), then a 12:48 cooldown \u2014 so the similar average HR hides a different shape: today\u2019s working miles were slower than that TT but at similar HR (151\u2013152). vs Sun Nov 29 step-back 70 min VB 1:11:31 / 5.5 mi @ 13:00/mi, HR 138/160: pace almost the same (12:59 vs 13:00), avg HR +6, max \u22122 \u2014 Nov 29\u2019s 138 was Z2; today\u2019s 144 is Z3. vs Fri Nov 27 extra easy VB 0:44:30 / 3.05 mi @ 14:37/mi, HR 121/129: +15:59, +1.61 mi, 1:38/mi faster, avg HR +23, max +29. vs Sun Dec 6 long easy VB 1:32:20 / 6.31 mi @ 14:38/mi, HR 120/143: 31:51 shorter, \u22121.65 mi, 1:39/mi faster, avg HR +24, max +15 \u2014 Dec 6 was 96% Z1. vs Mon Dec 7 bonus easy jog 0:31:45 / 2.13 mi @ 14:56/mi, HR 120/128: +28:44, +2.53 mi, 1:57/mi faster, avg HR +24, max +30. Dec 3 strides had no GPS, so pace is not compared; avg/max HR 130/160 vs today\u2019s 144/158. Pace 12:59/mi is quicker than the recent easy runs (~14:37\u201314:56) but matches Nov 29\u2019s Z2-average long run, so pace alone does not show a threshold effort. The ~72\u00b0F morning is warm for December (Dec 2 was about 63\u00b0F / 17\u00b0C; Dec 6 about 68\u00b0F / 20\u00b0C) and can raise HR at a given pace, but it does not make this a Z2 session. Mostly continuous running (2:14 walking). Felt Strong, RPE 6/10. No warning sign.",
+          "activityId": 25330224837,
+          "avgHr": 144,
+          "maxHr": 158,
+          "calories": 725
+        }
+      ]
     },
     {
       "date": "2026-12-09",
