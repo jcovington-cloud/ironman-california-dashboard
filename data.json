@@ -14,7 +14,7 @@
     "overUnderTolerance": 50,
     "currentPhase": "Base 1",
     "timezone": "America/New_York",
-    "lastUpdated": "2026-12-08T23:28:29-05:00",
+    "lastUpdated": "2026-12-09T07:07:28-05:00",
     "sources": [
       "Garmin",
       "MyFitnessPal",
@@ -234,12 +234,12 @@
     "weightCurrentLb": 245.2,
     "sessionsNote": "Each day keeps one workouts[] row for plan + MFP nutrition. All Garmin activities for that day go in sessions[]. Legacy garmin* fields = primary/planned activity. Future refreshes MUST preserve every Garmin session for a day \u2014 never bury extras only in workoutNotes.",
     "lastRefresh": {
-      "routine": "Nightly MFP final numbers",
-      "slot": "nightly",
-      "date": "2026-12-08",
+      "routine": "Log Dec 9 bike",
+      "slot": "morning",
+      "date": "2026-12-09",
       "materialChange": true,
-      "notes": "Final (nightly MFP): 2295 vs exercise-adjusted 3085 (base 2360 + 725 run); -790 Under. P96/C249/F104.",
-      "iso": "2026-12-08T23:28:29-05:00"
+      "notes": "Logged Wed Dec 9 indoor Rouvy 1:00:07 / 17.1 mi @ 17.1 mph, HR 119/132, 102 W. Planned 60 min Z2 + spin-ups; duration 100%; HR mostly Z2. Cadence not recorded, so spin-ups not confirmed. MFP left empty.",
+      "iso": "2026-12-09T07:07:28-05:00"
     },
     "poolSchedule": {
       "checked": "2026-12-07",
@@ -3805,12 +3805,12 @@
       "plannedSession": "Bike 60 min Z2 + spin-ups",
       "plannedMinutes": 60,
       "plannedSport": "Bike",
-      "garminActivity": null,
-      "garminMinutes": null,
-      "garminDistance": null,
-      "garminPace": null,
-      "workoutStatus": "Planned",
-      "workoutCompletionPct": null,
+      "garminActivity": "Indoor Cycling",
+      "garminMinutes": 60.1,
+      "garminDistance": 17.1,
+      "garminPace": "17.1 mph",
+      "workoutStatus": "Completed",
+      "workoutCompletionPct": 100,
       "plannedCalories": null,
       "mfpCalories": null,
       "calorieDelta": null,
@@ -3819,8 +3819,25 @@
       "carbs": null,
       "fat": null,
       "nutritionNotes": "Base 1 week 2 (load) (Friel)",
-      "workoutNotes": "5:30 AM ET \u00b7 Base 1 week 2 (load) \u2014 aerobic endurance + pedaling skill: 4 x 1-min high-cadence spin-ups (easy gear, smooth), full recoveries. Zone 2 by HR zones set from Dec 1/5 tests.",
-      "sessions": []
+      "workoutNotes": "Indoor Rouvy (IM Waco) on the Wahoo/Kickr; 6:02 AM ET; Garmin \u201cIndoor Cycling IM WACO ROUVY\u201d, activity 25341357207; 1:00:07 / 17.1 mi @ 17.1 mph; avg/max HR 119/132; 102 W avg, 113 W NP (Rouvy/Kickr); cadence not recorded; 470 cal. 100% of the planned 60 min (1:00:07). Started at 6:02 rather than the planned 5:30. Planned: Bike 60 min Z2 + spin-ups \u2014 4 x 1-min high-cadence spin-ups (easy gear, smooth), full recoveries. Spin-ups: bike cadence is 0 on every sample, and the recorded sensors are Wahoo fitness equipment and bike power (no cadence sensor). Lap endpoints returned 404, so the 18 laps in the activity metadata could not be read. Power has a few short spikes (about 26 s around 5:09 peaking at 266 W, and briefer spikes near 11:36, 15:53, 35:03, and 54:26), but spin-ups are high-cadence, easy-gear efforts, so power cannot show whether the four spin-ups happened. No evidence either way \u2014 not treated as skipped. Bike HR zones (Friel cycling, LTHR 142): Z1 \u2264114, Z2 115\u2013127, Z3 128\u2013132, Z4 133\u2013141, Z5a 142\u2013145, Z5b 146\u2013151, Z5c 152+. Avg HR 119 is mid Z2. Max 132 is the top of Z3, a brief early touch around 4:33. Sample time: about 84% Z2, 12% Z1 (mostly the opening minutes, HR climbing from 71), and 4% Z3. HR stayed in Z2 for most of the ride. Progress (power compared only with Rouvy/Kickr rides from Nov 4 on): vs Wed Nov 25 easy Rouvy 0:50:07 / 15.72 mi @ 18.8 mph, 103 W, HR 115/133: +10:00, \u22121 W, avg HR +4, max \u22121 \u2014 almost the same easy power. vs Thu Nov 19 60-min easy Rouvy 1:00:04 / 19.18 mi @ 19.2 mph, 107 W, HR 123/145: same duration, \u22125 W, avg HR \u22124, max \u221213. vs Wed Nov 11 60-min Rouvy 1:00:20 / 16.03 mi @ 15.9 mph, 105 W, HR 122/172: same duration, \u22123 W, avg HR \u22123 (Nov 11 max 172 was a spike). vs Wed Nov 4 midweek easy Rouvy 55:09 / 17.24 mi @ 18.8 mph, 107 W, HR 128/138: +5 min, \u22125 W, avg HR \u22129. vs Sat Nov 28 90-min step-back Rouvy 1:30:31 / 25.55 mi @ 16.9 mph, 92 W, HR 114/127: 30 min shorter, +10 W, avg HR +5, max +5 \u2014 that ride was the easier long step-back. Speed is Rouvy virtual-course speed and is not used as a fitness comparison. Context only, not like-for-like: Sat Dec 5 bike LTHR test 1:01:09 / 19.51 mi, avg/max HR 132/154, 117 W avg (20-min TT 171 W, HR 149). Today\u2019s 102 W and HR 119 sit well below that test, as an easy Z2 ride should. Controlled easy Z2 ride. No fatigue flag.",
+      "sessions": [
+        {
+          "sport": "Bike",
+          "activity": "Indoor Cycling (Rouvy, IM Waco)",
+          "minutes": 60.1,
+          "distanceMi": 17.1,
+          "pace": "17.1 mph",
+          "startEt": "06:02",
+          "planned": true,
+          "completionPct": 100,
+          "notes": "Indoor Rouvy (IM Waco) on the Wahoo/Kickr; 6:02 AM ET; Garmin \u201cIndoor Cycling IM WACO ROUVY\u201d, activity 25341357207; 1:00:07 / 17.1 mi @ 17.1 mph; avg/max HR 119/132; 102 W avg, 113 W NP (Rouvy/Kickr); cadence not recorded; 470 cal. 100% of the planned 60 min (1:00:07). Started at 6:02 rather than the planned 5:30. Planned: Bike 60 min Z2 + spin-ups \u2014 4 x 1-min high-cadence spin-ups (easy gear, smooth), full recoveries. Spin-ups: bike cadence is 0 on every sample, and the recorded sensors are Wahoo fitness equipment and bike power (no cadence sensor). Lap endpoints returned 404, so the 18 laps in the activity metadata could not be read. Power has a few short spikes (about 26 s around 5:09 peaking at 266 W, and briefer spikes near 11:36, 15:53, 35:03, and 54:26), but spin-ups are high-cadence, easy-gear efforts, so power cannot show whether the four spin-ups happened. No evidence either way \u2014 not treated as skipped. Bike HR zones (Friel cycling, LTHR 142): Z1 \u2264114, Z2 115\u2013127, Z3 128\u2013132, Z4 133\u2013141, Z5a 142\u2013145, Z5b 146\u2013151, Z5c 152+. Avg HR 119 is mid Z2. Max 132 is the top of Z3, a brief early touch around 4:33. Sample time: about 84% Z2, 12% Z1 (mostly the opening minutes, HR climbing from 71), and 4% Z3. HR stayed in Z2 for most of the ride. Progress (power compared only with Rouvy/Kickr rides from Nov 4 on): vs Wed Nov 25 easy Rouvy 0:50:07 / 15.72 mi @ 18.8 mph, 103 W, HR 115/133: +10:00, \u22121 W, avg HR +4, max \u22121 \u2014 almost the same easy power. vs Thu Nov 19 60-min easy Rouvy 1:00:04 / 19.18 mi @ 19.2 mph, 107 W, HR 123/145: same duration, \u22125 W, avg HR \u22124, max \u221213. vs Wed Nov 11 60-min Rouvy 1:00:20 / 16.03 mi @ 15.9 mph, 105 W, HR 122/172: same duration, \u22123 W, avg HR \u22123 (Nov 11 max 172 was a spike). vs Wed Nov 4 midweek easy Rouvy 55:09 / 17.24 mi @ 18.8 mph, 107 W, HR 128/138: +5 min, \u22125 W, avg HR \u22129. vs Sat Nov 28 90-min step-back Rouvy 1:30:31 / 25.55 mi @ 16.9 mph, 92 W, HR 114/127: 30 min shorter, +10 W, avg HR +5, max +5 \u2014 that ride was the easier long step-back. Speed is Rouvy virtual-course speed and is not used as a fitness comparison. Context only, not like-for-like: Sat Dec 5 bike LTHR test 1:01:09 / 19.51 mi, avg/max HR 132/154, 117 W avg (20-min TT 171 W, HR 149). Today\u2019s 102 W and HR 119 sit well below that test, as an easy Z2 ride should. Controlled easy Z2 ride. No fatigue flag.",
+          "activityId": 25341357207,
+          "avgHr": 119,
+          "maxHr": 132,
+          "avgPowerW": 102,
+          "calories": 470
+        }
+      ]
     },
     {
       "date": "2026-12-10",
