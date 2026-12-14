@@ -14,7 +14,7 @@
     "overUnderTolerance": 50,
     "currentPhase": "Base 1",
     "timezone": "America/New_York",
-    "lastUpdated": "2026-12-13T23:28:37-05:00",
+    "lastUpdated": "2026-12-14T06:48:10-05:00",
     "sources": [
       "Garmin",
       "MyFitnessPal",
@@ -242,7 +242,7 @@
       "iso": "2026-12-11T23:30:23-05:00"
     },
     "poolSchedule": {
-      "checked": "2026-12-07",
+      "checked": "2026-12-14",
       "source": "https://virginia-beach-departments-docs.s3.amazonaws.com/parks-rec/RecCenters/Bow-Creek-Pool-Schedule.pdf",
       "scheduleMonth": "December 2026 (last updated Nov 27, 2026)",
       "lapSwim": "Mon-Thu 6am-2:30pm (Mon/Wed also 8-9pm; Tue/Thu 8:30-9pm); Fri 6-8:10am + 9:20am-2:30pm + 5:15-8pm; Sat 9am-1pm (2 lanes) + 1-5pm (1 lane); Sun 11am-1pm (2) + 1-5pm (1)",
