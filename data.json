@@ -14,7 +14,7 @@
     "overUnderTolerance": 50,
     "currentPhase": "Base 1",
     "timezone": "America/New_York",
-    "lastUpdated": "2026-12-15T23:36:56-05:00",
+    "lastUpdated": "2026-12-16T07:12:33-05:00",
     "sources": [
       "Garmin",
       "MyFitnessPal",
@@ -4098,12 +4098,12 @@
       "plannedSession": "Bike 45 min easy",
       "plannedMinutes": 45,
       "plannedSport": "Bike",
-      "garminActivity": null,
-      "garminMinutes": null,
-      "garminDistance": null,
-      "garminPace": null,
-      "workoutStatus": "Planned",
-      "workoutCompletionPct": null,
+      "garminActivity": "Indoor Cycling",
+      "garminMinutes": 46.2,
+      "garminDistance": 11.03,
+      "garminPace": "14.3 mph",
+      "workoutStatus": "Completed",
+      "workoutCompletionPct": 103,
       "plannedCalories": null,
       "mfpCalories": null,
       "calorieDelta": null,
@@ -4112,8 +4112,25 @@
       "carbs": null,
       "fat": null,
       "nutritionNotes": "Base 1 week 3 (recovery week) (Friel)",
-      "workoutNotes": "5:30 AM ET \u00b7 Base 1 week 3 (recovery week) \u2014 easy spin. Zone 2 by HR zones set from Dec 1/5 tests (stay low Z1\u2013Z2).",
-      "sessions": []
+      "workoutNotes": "Planned: Bike 45 min easy \u2014 Base 1 week 3 (recovery week), easy spin, stay low Z1\u2013Z2 (bike LTHR 142). Jon (Dec 16, 7:10 AM): \u201cWorkout is done. 370\u2019 of climbing.\u201d Indoor Rouvy (IM Waco) on the Wahoo/Kickr; 6:21 AM ET (planned 5:30 slot); Garmin \u201cIndoor Cycling - rouvy im Waco - 370\u2019 climb\u201d, activity 25413224426; 0:46:11 / 11.03 mi @ 14.3 mph (Rouvy virtual-course speed, not used as a fitness comparison); avg/max HR 122/143 (min 88); 113 W avg, 121 W NP, max 242 W (Rouvy/Kickr); cadence not recorded; 390 cal; Garmin TE 4.1 (Aerobic Base), anaerobic TE 2.0, RPE 6/10, feel 50; elevation gain 370 ft per Jon (Garmin details have no elevation stream for this indoor ride). 103% of the planned 45 min (46.2 min).\nClimb: from about 27:30 to 32:00 speed dropped to ~4\u20137 mph while power rose to ~145\u2013175 W (avg 144 W over 27:30\u201332:00), and a shorter rise followed around 33:00\u201334:30 \u2014 consistent with the 370 ft climb Jon reported. Power after the climb averaged ~94 W, vs ~116 W before it.\nBike HR zones (Friel cycling, LTHR 142): Z1 \u2264114, Z2 115\u2013127, Z3 128\u2013132, Z4 133\u2013141, Z5a 142\u2013145, Z5b 146\u2013151, Z5c 152+. Avg HR 122 is mid Z2. Time in zones: Z1 6:10 (13.4%), Z2 33:16 (72.0%), Z3 3:39 (7.9%), Z4 3:00 (6.5%), Z5a 0:06 (0.2%). About 85% was Z1\u2013Z2. Nearly all the Z3\u2013Z4 time was the climb (HR 128\u2013138 from about 28:30 to 34:41). Session max 143 came from a brief ~10-second spike at about 4:42 (HR jumped 113\u2192143 and back to 114 while power stayed ~120 W and speed was steady), which looks like a wrist-HR blip rather than a real effort; excluding it, the ride max was 138 on the climb. First half avg HR 117, second half 126 \u2014 the rise is the climb, not steady drift.\nProgress (power compared only with Rouvy/Kickr rides from Nov 4 on): vs Tue Nov 25 easy 50-min Rouvy (step-back week) 0:50:07 / 15.72 mi, 103 W, HR 115/133: 3:56 shorter, +10 W, avg HR +7, max +10 (Nov 25: 70% Z2, 25% Z1). vs Wed Dec 9 60-min Z2 Rouvy (IM Waco) 1:00:07 / 17.1 mi, 102 W, HR 119/132: 13:56 shorter, +11 W, avg HR +3, max +11 (Dec 9: 84% Z2, 4% Z3, none higher). vs Thu Nov 19 60-min easy Rouvy 1:00:04 / 19.18 mi, 107 W, HR 123/145: 13:53 shorter, +6 W, avg HR \u22121, max \u22122 (Nov 19 drifted to Z3\u2013Z4 late, ~39% Z3+). Trend: average power is ~6\u201311 W above recent easy Rouvy rides and avg HR is a few bpm higher than the step-back rides, mostly from the climb \u2014 before and after the climb the effort sat in Z2. Not compared with the Sat Dec 12 outdoor Chesapeake ride (outdoor power meter is a separate source).\nRecovery-week note: the ride averaged mid Z2 as planned, but the climb lifted HR into Z3\u2013Z4 for about 6 minutes and Garmin rated it TE 4.1 / RPE 6/10, a bit more load than a flat easy spin. Fine for one recovery-week ride; keep Saturday\u2019s 75-min long ride and the easy runs truly easy (low Z1\u2013Z2). If any unusual fatigue, poor sleep, or soreness shows up, check in with your doctor.",
+      "sessions": [
+        {
+          "sport": "Bike",
+          "activity": "Indoor Cycling (Rouvy, IM Waco, 370' climb)",
+          "minutes": 46.2,
+          "distanceMi": 11.03,
+          "pace": "14.3 mph",
+          "startEt": "06:21",
+          "planned": true,
+          "completionPct": 103,
+          "notes": "Planned: Bike 45 min easy \u2014 Base 1 week 3 (recovery week), easy spin, stay low Z1\u2013Z2 (bike LTHR 142). Jon (Dec 16, 7:10 AM): \u201cWorkout is done. 370\u2019 of climbing.\u201d Indoor Rouvy (IM Waco) on the Wahoo/Kickr; 6:21 AM ET (planned 5:30 slot); Garmin \u201cIndoor Cycling - rouvy im Waco - 370\u2019 climb\u201d, activity 25413224426; 0:46:11 / 11.03 mi @ 14.3 mph (Rouvy virtual-course speed, not used as a fitness comparison); avg/max HR 122/143 (min 88); 113 W avg, 121 W NP, max 242 W (Rouvy/Kickr); cadence not recorded; 390 cal; Garmin TE 4.1 (Aerobic Base), anaerobic TE 2.0, RPE 6/10, feel 50; elevation gain 370 ft per Jon (Garmin details have no elevation stream for this indoor ride). 103% of the planned 45 min (46.2 min).\nClimb: from about 27:30 to 32:00 speed dropped to ~4\u20137 mph while power rose to ~145\u2013175 W (avg 144 W over 27:30\u201332:00), and a shorter rise followed around 33:00\u201334:30 \u2014 consistent with the 370 ft climb Jon reported. Power after the climb averaged ~94 W, vs ~116 W before it.\nBike HR zones (Friel cycling, LTHR 142): Z1 \u2264114, Z2 115\u2013127, Z3 128\u2013132, Z4 133\u2013141, Z5a 142\u2013145, Z5b 146\u2013151, Z5c 152+. Avg HR 122 is mid Z2. Time in zones: Z1 6:10 (13.4%), Z2 33:16 (72.0%), Z3 3:39 (7.9%), Z4 3:00 (6.5%), Z5a 0:06 (0.2%). About 85% was Z1\u2013Z2. Nearly all the Z3\u2013Z4 time was the climb (HR 128\u2013138 from about 28:30 to 34:41). Session max 143 came from a brief ~10-second spike at about 4:42 (HR jumped 113\u2192143 and back to 114 while power stayed ~120 W and speed was steady), which looks like a wrist-HR blip rather than a real effort; excluding it, the ride max was 138 on the climb. First half avg HR 117, second half 126 \u2014 the rise is the climb, not steady drift.\nProgress (power compared only with Rouvy/Kickr rides from Nov 4 on): vs Tue Nov 25 easy 50-min Rouvy (step-back week) 0:50:07 / 15.72 mi, 103 W, HR 115/133: 3:56 shorter, +10 W, avg HR +7, max +10 (Nov 25: 70% Z2, 25% Z1). vs Wed Dec 9 60-min Z2 Rouvy (IM Waco) 1:00:07 / 17.1 mi, 102 W, HR 119/132: 13:56 shorter, +11 W, avg HR +3, max +11 (Dec 9: 84% Z2, 4% Z3, none higher). vs Thu Nov 19 60-min easy Rouvy 1:00:04 / 19.18 mi, 107 W, HR 123/145: 13:53 shorter, +6 W, avg HR \u22121, max \u22122 (Nov 19 drifted to Z3\u2013Z4 late, ~39% Z3+). Trend: average power is ~6\u201311 W above recent easy Rouvy rides and avg HR is a few bpm higher than the step-back rides, mostly from the climb \u2014 before and after the climb the effort sat in Z2. Not compared with the Sat Dec 12 outdoor Chesapeake ride (outdoor power meter is a separate source).\nRecovery-week note: the ride averaged mid Z2 as planned, but the climb lifted HR into Z3\u2013Z4 for about 6 minutes and Garmin rated it TE 4.1 / RPE 6/10, a bit more load than a flat easy spin. Fine for one recovery-week ride; keep Saturday\u2019s 75-min long ride and the easy runs truly easy (low Z1\u2013Z2). If any unusual fatigue, poor sleep, or soreness shows up, check in with your doctor.",
+          "activityId": 25413224426,
+          "avgHr": 122,
+          "maxHr": 143,
+          "avgPowerW": 113,
+          "calories": 390
+        }
+      ]
     },
     {
       "date": "2026-12-17",
