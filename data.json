@@ -14,7 +14,7 @@
     "overUnderTolerance": 50,
     "currentPhase": "Base 1",
     "timezone": "America/New_York",
-    "lastUpdated": "2026-12-17T23:30:42-05:00",
+    "lastUpdated": "2026-12-18T07:20:57-05:00",
     "sources": [
       "Garmin",
       "MyFitnessPal",
@@ -4192,12 +4192,12 @@
       "plannedSession": "Run 30 min easy",
       "plannedMinutes": 30,
       "plannedSport": "Run",
-      "garminActivity": null,
-      "garminMinutes": null,
-      "garminDistance": null,
-      "garminPace": null,
-      "workoutStatus": "Planned",
-      "workoutCompletionPct": null,
+      "garminActivity": "Running",
+      "garminMinutes": 48.9,
+      "garminDistance": 3.37,
+      "garminPace": "14:32/mi",
+      "workoutStatus": "Completed",
+      "workoutCompletionPct": 163,
       "plannedCalories": null,
       "mfpCalories": null,
       "calorieDelta": null,
@@ -4206,8 +4206,24 @@
       "carbs": null,
       "fat": null,
       "nutritionNotes": "Base 1 week 3 (recovery week) (Friel)",
-      "workoutNotes": "6:00 AM ET \u00b7 Base 1 week 3 (recovery week) \u2014 easy 30 min run, conversational Z1\u2013Z2, HR \u2264139 (run LTHR 155; Z2 132\u2013139). Optional unscheduled pool swim is fine and will be logged if you go.",
-      "sessions": []
+      "workoutNotes": "Planned: Run 30 min easy, 6:00\u20136:30 AM ET \u2014 Base 1 week 3 (recovery week) (Friel), conversational Z1\u2013Z2, HR \u2264139 (run LTHR 155; Z2 132\u2013139). Jon (Dec 18): \u201cWorkout is done.\u201d Outdoor Virginia Beach; 6:22 AM ET; Garmin \u201cVirginia Beach Running\u201d, activity 25433222665; GPS start/end recorded (flat, +6/\u221211 m), so pace is compared. 0:48:55 (moving 0:48:53, no real stops) / 3.37 mi @ 14:32/mi; avg/max HR 146/161 (min 69); cadence 140 spm; 530 cal; Garmin TE 2.2 (label RECOVERY), anaerobic TE 0.0, RPE 4/10, feel 50; Garmin intensity minutes 9 moderate / 39 vigorous (running power recorded, not used). 163% of the planned 30 min (48.9 min) \u2014 18:55 longer than planned.\n\nEffort: Garmin\u2019s run/walk detector tagged 3.04 mi / 44:07 as running (avg HR 148) and 0.32 mi / 4:47 as walking (avg HR 134); cadence averaged 140 spm, so this looks like a steady easy-paced jog/shuffle, the same pattern as Dec 11 and Dec 14. The per-second details, splits and lap endpoints returned 404 today, so no mile splits or second-by-second trace.\n\nRun HR zones (Friel, LTHR 155): Z1 \u2264131, Z2 132\u2013139, Z3 140\u2013146, Z4 147\u2013154, Z5a 155+. Overall avg HR 146 is the top of Z3, 7 bpm above the \u2264139 easy cap. Exact Friel time-in-zone can\u2019t be computed without the per-second HR trace. Garmin\u2019s own zone buckets (close to, but not exactly, the Friel zones): 1:51 (4%) zone 1, 2:30 (5%) zone 2, 16:30 (34%) zone 3, 23:29 (49%) zone 4, 4:00 (8%) zone 5 \u2014 only ~9% in Garmin zones 1\u20132 and ~91% in zone 3 or higher.\n\nProgress (same easy-paced outdoor VB jogs, ~14:30\u201314:40/mi): vs Fri Dec 11 (same planned Run 30 min easy) 0:47:19 / 3.26 mi @ 14:31/mi, HR 122/141, cadence 139: +1:36, +0.11 mi, 1 s/mi slower, avg HR +24, max +20 (Dec 11 was 98.5% Friel Z1). vs Mon Dec 14 easy jog 0:44:26 / 3.03 mi @ 14:40/mi, HR 121/138: +4:29, +0.34 mi, 8 s/mi faster, avg HR +25, max +23. vs Sat Dec 12 easy 0:30:43 / 2.12 mi @ 14:31/mi, HR 127/141: +18:12, same pace, avg HR +19, max +20. vs Sun Nov 1 0:49:23 / 3.37 mi @ 14:39/mi, HR 114/126: 28 s shorter, same distance, 7 s/mi faster, avg HR +32, max +35. vs Mon Nov 2 0:48:42 / 3.38 mi @ 14:26/mi, HR 126/140: +13 s, \u22120.01 mi, 6 s/mi slower, avg HR +20, max +21. vs Thu Dec 17 strides run 0:32:18 / 2.44 mi @ 13:13/mi, HR 130/161: avg HR +16 at a slower pace. Trend: pace is essentially unchanged from the recent easy runs (14:31\u201314:40/mi), but HR is ~20\u201325 bpm higher than those same-pace runs and mostly in Z3\u2013Z4 instead of Z1. Earlier high-HR days were Dec 8 (avg 144) and Dec 10 (avg 140), but those were faster runs; today the HR was high at easy pace.\n\nRecovery-week note: the effort was not easy \u2014 avg HR 146 (top of Z3) with ~91% of the time in Garmin zone 3 or higher \u2014 and the run was 19 min longer than the planned 30, even though Jon rated it RPE 4/10. Keep Saturday\u2019s 75-min long ride truly easy (low Z1\u2013Z2, bike HR \u2264127). If unusual fatigue, poor sleep, or feeling unwell shows up, check in with your doctor.",
+      "sessions": [
+        {
+          "sport": "Run",
+          "activity": "Running (Virginia Beach)",
+          "minutes": 48.9,
+          "distanceMi": 3.37,
+          "pace": "14:32/mi",
+          "startEt": "06:22",
+          "planned": true,
+          "completionPct": 163,
+          "notes": "Planned: Run 30 min easy, 6:00\u20136:30 AM ET \u2014 Base 1 week 3 (recovery week) (Friel), conversational Z1\u2013Z2, HR \u2264139 (run LTHR 155; Z2 132\u2013139). Jon (Dec 18): \u201cWorkout is done.\u201d Outdoor Virginia Beach; 6:22 AM ET; Garmin \u201cVirginia Beach Running\u201d, activity 25433222665; GPS start/end recorded (flat, +6/\u221211 m), so pace is compared. 0:48:55 (moving 0:48:53, no real stops) / 3.37 mi @ 14:32/mi; avg/max HR 146/161 (min 69); cadence 140 spm; 530 cal; Garmin TE 2.2 (label RECOVERY), anaerobic TE 0.0, RPE 4/10, feel 50; Garmin intensity minutes 9 moderate / 39 vigorous (running power recorded, not used). 163% of the planned 30 min (48.9 min) \u2014 18:55 longer than planned.\n\nEffort: Garmin\u2019s run/walk detector tagged 3.04 mi / 44:07 as running (avg HR 148) and 0.32 mi / 4:47 as walking (avg HR 134); cadence averaged 140 spm, so this looks like a steady easy-paced jog/shuffle, the same pattern as Dec 11 and Dec 14. The per-second details, splits and lap endpoints returned 404 today, so no mile splits or second-by-second trace.\n\nRun HR zones (Friel, LTHR 155): Z1 \u2264131, Z2 132\u2013139, Z3 140\u2013146, Z4 147\u2013154, Z5a 155+. Overall avg HR 146 is the top of Z3, 7 bpm above the \u2264139 easy cap. Exact Friel time-in-zone can\u2019t be computed without the per-second HR trace. Garmin\u2019s own zone buckets (close to, but not exactly, the Friel zones): 1:51 (4%) zone 1, 2:30 (5%) zone 2, 16:30 (34%) zone 3, 23:29 (49%) zone 4, 4:00 (8%) zone 5 \u2014 only ~9% in Garmin zones 1\u20132 and ~91% in zone 3 or higher.\n\nProgress (same easy-paced outdoor VB jogs, ~14:30\u201314:40/mi): vs Fri Dec 11 (same planned Run 30 min easy) 0:47:19 / 3.26 mi @ 14:31/mi, HR 122/141, cadence 139: +1:36, +0.11 mi, 1 s/mi slower, avg HR +24, max +20 (Dec 11 was 98.5% Friel Z1). vs Mon Dec 14 easy jog 0:44:26 / 3.03 mi @ 14:40/mi, HR 121/138: +4:29, +0.34 mi, 8 s/mi faster, avg HR +25, max +23. vs Sat Dec 12 easy 0:30:43 / 2.12 mi @ 14:31/mi, HR 127/141: +18:12, same pace, avg HR +19, max +20. vs Sun Nov 1 0:49:23 / 3.37 mi @ 14:39/mi, HR 114/126: 28 s shorter, same distance, 7 s/mi faster, avg HR +32, max +35. vs Mon Nov 2 0:48:42 / 3.38 mi @ 14:26/mi, HR 126/140: +13 s, \u22120.01 mi, 6 s/mi slower, avg HR +20, max +21. vs Thu Dec 17 strides run 0:32:18 / 2.44 mi @ 13:13/mi, HR 130/161: avg HR +16 at a slower pace. Trend: pace is essentially unchanged from the recent easy runs (14:31\u201314:40/mi), but HR is ~20\u201325 bpm higher than those same-pace runs and mostly in Z3\u2013Z4 instead of Z1. Earlier high-HR days were Dec 8 (avg 144) and Dec 10 (avg 140), but those were faster runs; today the HR was high at easy pace.\n\nRecovery-week note: the effort was not easy \u2014 avg HR 146 (top of Z3) with ~91% of the time in Garmin zone 3 or higher \u2014 and the run was 19 min longer than the planned 30, even though Jon rated it RPE 4/10. Keep Saturday\u2019s 75-min long ride truly easy (low Z1\u2013Z2, bike HR \u2264127). If unusual fatigue, poor sleep, or feeling unwell shows up, check in with your doctor.",
+          "activityId": 25433222665,
+          "avgHr": 146,
+          "maxHr": 161,
+          "calories": 530
+        }
+      ]
     },
     {
       "date": "2026-12-19",
