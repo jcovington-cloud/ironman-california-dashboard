@@ -14,7 +14,7 @@
     "overUnderTolerance": 50,
     "currentPhase": "Base 1",
     "timezone": "America/New_York",
-    "lastUpdated": "2026-12-19T09:33:54-05:00",
+    "lastUpdated": "2026-12-19T23:28:52-05:00",
     "sources": [
       "Garmin",
       "MyFitnessPal",
@@ -241,10 +241,10 @@
     "lastRefresh": {
       "routine": "Nightly MFP final numbers",
       "slot": "nightly",
-      "date": "2026-12-16",
+      "date": "2026-12-19",
       "materialChange": true,
-      "notes": "Dec 16 MFP finals: 2338 kcal (P120/C138/F149) vs exercise-adjusted 2750 (base 2360 + 390 bike); -412 Under. Locked Daily Log not updated (Google Sheets sign-in verification in box browser).",
-      "iso": "2026-12-16T23:35:16-05:00"
+      "notes": "Final (nightly MFP): 2155 vs exercise-adjusted 2926 (base 2360 + 566 exercise); -771 Under. P108/C216/F95.",
+      "iso": "2026-12-19T23:28:52-05:00"
     },
     "poolSchedule": {
       "checked": "2026-12-14",
@@ -4237,14 +4237,14 @@
       "garminPace": "17.8 mph",
       "workoutStatus": "Completed",
       "workoutCompletionPct": 104,
-      "plannedCalories": null,
-      "mfpCalories": null,
-      "calorieDelta": null,
-      "overUnder": null,
-      "protein": null,
-      "carbs": null,
-      "fat": null,
-      "nutritionNotes": "Base 1 week 3 (Friel)",
+      "plannedCalories": 2926,
+      "mfpCalories": 2155,
+      "calorieDelta": -771,
+      "overUnder": "Under",
+      "protein": 108,
+      "carbs": 216,
+      "fat": 95,
+      "nutritionNotes": "Final (nightly MFP): 2155 vs exercise-adjusted 2926 (base 2360 + 566 exercise); -771 Under. P108/C216/F95. Protein 38 g short of the 146 goal; fat 3 g under the 98 goal; snacks 140 kcal (Gatorade Frost 20 oz); diary not marked complete. Base 1 week 3 (recovery week) (Friel).",
       "workoutNotes": "Planned: Bike 75 min easy, 6:30\u20137:45 AM ET \u2014 Base 1 week 3 long ride (recovery week) (Friel), easy, stay low Z1\u2013Z2 (bike LTHR 142; Z2 115\u2013127, easy cap \u2264127). Jon (Dec 19, 9:31 AM): \u201cRide is done.\u201d Indoor Rouvy (\u201cTX flat\u201d) on the Wahoo/Kickr; 8:09 AM ET (planned 6:30 slot); Garmin \u201cIndoor Cycling rouvy TX flat\u201d, activity 25444208642. Sensors: Wahoo fitness equipment/power and Garmin bike speed; no HR strap listed, so HR is from the watch. 1:18:11 (moving 1:18:02, no real stops) / 23.15 mi @ 17.8 mph (Rouvy virtual-course speed, not used as a fitness comparison); avg/max HR 119/130 (min 97); 92 W avg, 94 W NP, max 269 W (Rouvy/Kickr); cadence not recorded; 566 cal; Garmin TE 3.5 (Aerobic Base), anaerobic TE 0.6, RPE 4/10, feel 50; TSS 43.5, IF 0.58; Body Battery \u221215. 104% of the planned 75 min (78.2 min).\n\nBike HR zones (Friel cycling, LTHR 142): Z1 \u2264114, Z2 115\u2013127, Z3 128\u2013132, Z4 133\u2013141, Z5a 142+. Avg HR 119 is low-to-mid Z2, 8 bpm under the \u2264127 easy cap; max 130 is the bottom of Z3. The per-second details, splits and HR-zone endpoints returned 404 today, so exact Friel time-in-zone can\u2019t be computed from the trace. Garmin\u2019s own zone buckets for recent Rouvy rides line up closely with the Friel bike zones (Dec 16 and Dec 9: Garmin zones 1\u20132 \u2248 Friel Z1, Garmin zone 3 \u2248 Friel Z2, Garmin zone 4 \u2248 Friel Z3\u2013Z4, Garmin zone 5 \u2248 Friel Z5): today 0:00 zone 1, 15:20 (19.6%) zone 2, 61:21 (78.5%) zone 3, 1:30 (1.9%) zone 4, 0:00 zone 5 \u2014 so roughly 98% at or under 127 (Z1\u2013Z2) and about 1.5 min just into Z3.\n\nProgress (power compared only with Rouvy/Kickr rides from Nov 4 on): vs Sat Nov 28 long easy Rouvy (IM TX) 1:30:31 / 25.55 mi, 92 W, NP 94, HR 114/127: 12:20 shorter, same 92 W and NP, avg HR +5, max +3 (Nov 28 never went above 127). vs Sat Nov 21 2-hr Rouvy (IM TX) 2:00:07, 92 W, NP 95, HR 120/139: same power, avg HR \u22121, max \u22129 (Nov 21 spent ~26% in Garmin zone 4). vs Sat Nov 7 1:50 Rouvy (IM CA) 1:50:18, 95 W, HR 122/144: 3 W lower, avg HR \u22123, max \u221214. vs Wed Dec 9 60-min Z2 Rouvy (IM Waco) 1:00:07, 102 W, HR 119/132: +18:04, 10 W lower, same avg HR 119, max \u22122. vs Tue Nov 25 easy 50-min Rouvy (step-back week) 0:50:07, 103 W, HR 115/133: 11 W lower, avg HR +4, max \u22123. vs Wed Dec 16 easy Rouvy with 370 ft climb 0:46:11, 113 W, HR 122/143: 21 W lower, avg HR \u22123, max \u221213. Trend: at the same 92 W as the long easy Rouvy rides of November, avg HR is 114\u2013122 across those rides; today\u2019s 119 sits in the middle of that range, and the ride stayed almost entirely in Z1\u2013Z2. Not compared with the Sat Dec 12 outdoor Chesapeake ride (outdoor power meter is a separate source).\n\nFollow-up after Fri Dec 18 run (avg HR 146 at easy 14:32/mi pace, likely wrist cadence lock; Jon also mentioned possible hydration and switching levothyroxine to bedtime dosing): today\u2019s bike HR was normal for an easy ride \u2014 avg 119, low-to-mid Z2, ~98% at or under 127 \u2014 so the high run HR did not carry over to the bike.\n\nRecovery-week note: well-controlled easy long ride, right where a recovery week should be (RPE 4/10, TE 3.5). Tomorrow\u2019s 60-min easy long run: keep it conversational, low Z1\u2013Z2.",
       "sessions": [
         {
