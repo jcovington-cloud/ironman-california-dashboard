@@ -14,7 +14,7 @@
     "overUnderTolerance": 50,
     "currentPhase": "Base 1",
     "timezone": "America/New_York",
-    "lastUpdated": "2026-12-20T23:35:18-05:00",
+    "lastUpdated": "2026-12-21T06:51:56-05:00",
     "sources": [
       "Garmin",
       "MyFitnessPal",
@@ -247,13 +247,13 @@
       "iso": "2026-12-20T23:35:18-05:00"
     },
     "poolSchedule": {
-      "checked": "2026-12-14",
+      "checked": "2026-12-21",
       "source": "https://virginia-beach-departments-docs.s3.amazonaws.com/parks-rec/RecCenters/Bow-Creek-Pool-Schedule.pdf",
-      "scheduleMonth": "December 2026 (last updated Nov 27, 2026)",
+      "scheduleMonth": "December 2026 (last updated Nov 27, 2026); rechecked Mon Dec 21, unchanged from Dec 14",
       "lapSwim": "Mon-Thu 6am-2:30pm (Mon/Wed also 8-9pm; Tue/Thu 8:30-9pm); Fri 6-8:10am + 9:20am-2:30pm + 5:15-8pm; Sat 9am-1pm (2 lanes) + 1-5pm (1 lane); Sun 11am-1pm (2) + 1-5pm (1)",
       "openSwim": "Mon/Wed 9:30am-5pm + 8-9pm; Tue/Thu 9:30am-2:30pm + 8-9pm; Fri 9:30am-6pm + 7-8pm; Sat/Sun 11am-5pm",
       "blocks": "High school swim practice 2:30-5:30pm Mon-Fri (limited laps/space); Swim League 5:30-8:30pm Tue/Thu; Mon/Wed 5:15-8pm lessons in lap pool. Closures: Thu Dec 24 pool open 6am-12pm only; Thu Dec 31 open 6am-5pm. No Dec 25 hours posted - confirm before going.",
-      "plannedSwims": "None scheduled in December \u2014 swimming starts January 2027. Optional unscheduled pool visits are fine and will be logged if completed. Hours below are for reference if Jon goes.",
+      "plannedSwims": "None scheduled in December \u2014 no December swims are scheduled; swimming starts January 2027. Optional unscheduled pool visits are fine and will be logged if completed. Hours below are for reference if Jon goes.",
       "note": "Scheduled December Bow Creek swims were removed from the Training Calendar on Dec 7, 2026 at Jon's request. Swimming resumes after Jan 1, 2027."
     },
     "raceStart": "2027-11-14T07:20:00-06:00",
