@@ -14,7 +14,7 @@
     "overUnderTolerance": 50,
     "currentPhase": "Base 1",
     "timezone": "America/New_York",
-    "lastUpdated": "2026-12-21T06:51:56-05:00",
+    "lastUpdated": "2026-12-21T07:10:36-05:00",
     "sources": [
       "Garmin",
       "MyFitnessPal",
@@ -4310,12 +4310,12 @@
       "plannedSession": "Strength 30 min (Anatomical Adaptation) + weigh-in",
       "plannedMinutes": 30,
       "plannedSport": "Strength",
-      "garminActivity": null,
-      "garminMinutes": null,
+      "garminActivity": "Strength",
+      "garminMinutes": 30.1,
       "garminDistance": null,
       "garminPace": null,
-      "workoutStatus": "Planned",
-      "workoutCompletionPct": null,
+      "workoutStatus": "Completed",
+      "workoutCompletionPct": 100,
       "plannedCalories": null,
       "mfpCalories": null,
       "calorieDelta": null,
@@ -4324,8 +4324,39 @@
       "carbs": null,
       "fat": null,
       "nutritionNotes": "Base 1 week 4 (load) (Friel)",
-      "workoutNotes": "5:30 AM ET \u00b7 Base 1 week 4 (load) \u2014 Friel Anatomical Adaptation: light weight, 2\u20133 sets x 15\u201320 reps. Squats/goblet squats, lunges, step-ups, push-ups, rows, plank.",
-      "sessions": []
+      "workoutNotes": "Two sessions: extra easy outdoor run first, then planned Strength 30 min (Anatomical Adaptation). Base 1 week 4 (load), day 1. Jon (Dec 21, 7:08 AM): \u201cWorkout done plus an easy run.\u201d Completion 100% is of the planned 30-min strength; the run is a bonus, not part of that percentage. Total logged 1:00:50 (60.8 min). Monday weigh-in: no Dec 21 weight in Garmin (Garmin weight endpoints not available through the Personal API), the Daily Log, or the dashboard yet; last logged weigh-in is 244.8 lb on Dec 14.\nExtra easy run 6:05 AM ET (unplanned bonus, before strength); Garmin \u201cVirginia Beach Running\u201d, activity 25461525653; outdoor Virginia Beach, GPS start/end recorded (flat, +5/\u22128 m), so pace is compared. 0:30:44 (moving 0:30:42, no real stops) / 2.11 mi @ 14:34/mi; avg/max HR 134/154 (min 80); cadence 140 spm; 311 cal; Garmin TE 1.7 (Recovery), anaerobic TE 0.0, RPE 4/10, feel 50; Body Battery \u22125 (running power recorded, not used). Sensors: only the Wahoo trainer\u2019s fitness-equipment/power ANT+ entries are listed (same as Dec 18 and Dec 20); no HR strap, so HR is from the watch. Weather (Virginia Beach, actual, ~6 AM ET): about 41\u00b0F, feels like ~31\u00b0F, wind ~13 mph, dry \u2014 cool, not a heat factor. Garmin\u2019s run/walk detector tagged 1.92 mi / 27:54 as running (avg HR 136, ~14:31/mi) and 0.19 mi / 2:50 as walking (avg HR 113), so mostly a steady easy jog. The per-second details, splits and HR-zone endpoints returned 404 again today, so no mile splits or second-by-second trace.\nRun HR zones (Friel, LTHR 155): Z1 \u2264131, Z2 132\u2013139, Z3 140\u2013146, Z4 147\u2013154, Z5a 155+. Avg HR 134 is low Z2, 5 bpm under the \u2264139 easy cap; max 154 is the top of Z4. Exact Friel time-in-zone can\u2019t be computed without the per-second HR trace. Garmin\u2019s own zone buckets: 5:34 (19%) zone 1, 16:16 (55%) zone 2, 5:50 (20%) zone 3, 2:05 (7%) zone 4, 0:00 zone 5 \u2014 about 73% in Garmin zones 1\u20132 and about 27% in zones 3\u20134, so harder on HR than a typical easy run.\nProgress (outdoor VB easy runs, ~30 min bonus or similar pace/cadence): vs Sat Dec 12 extra easy morning run 0:30:43 / 2.12 mi @ 14:31/mi, HR 127/141, cadence 141 (closest match): 1 s longer, \u22120.01 mi, 3 s/mi slower, avg HR +7, max +13 (Dec 12 was 98% Garmin zones 1\u20132). vs Mon Dec 7 bonus jog after strength 0:31:45 / 2.13 mi @ 14:56/mi, HR 120/128, cadence 136: 1:01 shorter, \u22120.02 mi, 22 s/mi faster, avg HR +14, max +26. vs Sun Dec 20 long easy 1:08:39 / 4.67 mi @ 14:43/mi, HR 122/135, cadence 140: 37:55 shorter, \u22122.56 mi, 9 s/mi faster, avg HR +12, max +19. vs Fri Dec 18 easy 0:48:55 / 3.37 mi @ 14:32/mi, HR 146/161, cadence 140 (the wrist-HR one-off): 18:11 shorter, \u22121.26 mi, 2 s/mi slower, avg HR \u221212, max \u22127. vs Mon Dec 14 easy 0:44:26 / 3.03 mi @ 14:40/mi, HR 121/138, cadence 137: 13:42 shorter, \u22120.92 mi, 6 s/mi faster, avg HR +13, max +16. vs Fri Dec 11 easy 0:47:19 / 3.26 mi @ 14:31/mi, HR 122/141, cadence 139: 16:35 shorter, \u22121.15 mi, 3 s/mi slower, avg HR +12, max +13. Trend: pace (~14:34/mi) and cadence (140 spm) match the recent easy runs, but avg HR 134 sits 7\u201314 bpm above every easy run except the Dec 18 one-off, which averaged 122 or so (Dec 12 was 127). It is lower than Dec 18\u2019s 146, so Friday\u2019s pattern did not fully return, but HR ran warmer than the easy-run norm again today.\nStrength 6:37 AM ET (planned 5:30 slot), about 1 min after the bonus run ended; Garmin \u201cStrength\u201d, activity 25461835941; 0:30:06; avg/max HR 109/162 (min 67); 226 cal; Garmin TE 0.8 (Anaerobic Capacity), anaerobic TE 1.0; Body Battery \u22124; 100% of the planned 30 (30.1 min). Garmin logged 1 set and 11 reps; it often under-counts AA/core work, so that list isn\u2019t the full session. Garmin\u2019s own HR zone buckets: 2:34 (9%) zone 1, 20:15 (69%) zone 2, 6:05 (21%) zone 3, 0:13 (1%) zone 4, 0:09 (1%) zone 5 \u2014 mostly easy, with a brief spike to 162. vs Mon Dec 7 same 30-min AA strength 0:30:17, HR 97/129, 178 cal: 11 s shorter, avg HR +12, max +33, +48 cal. vs Mon Nov 30 same AA strength 0:30:21, HR 95/144, 173 cal: 15 s shorter, avg HR +14, max +18, +53 cal. Trend: same ~30-min session, but HR averaged 12\u201314 bpm higher than the last two Monday AA sessions, and the 162 max is the highest of the three \u2014 likely carried over from the run done right before it (Dec 7 and Nov 30 strength came first, before any run).",
+      "sessions": [
+        {
+          "sport": "Run",
+          "activity": "Running (Virginia Beach)",
+          "minutes": 30.7,
+          "distanceMi": 2.11,
+          "pace": "14:34/mi",
+          "startEt": "06:05",
+          "planned": false,
+          "completionPct": null,
+          "notes": "Extra easy run 6:05 AM ET (unplanned bonus, before strength); Garmin \u201cVirginia Beach Running\u201d, activity 25461525653; outdoor Virginia Beach, GPS start/end recorded (flat, +5/\u22128 m), so pace is compared. 0:30:44 (moving 0:30:42, no real stops) / 2.11 mi @ 14:34/mi; avg/max HR 134/154 (min 80); cadence 140 spm; 311 cal; Garmin TE 1.7 (Recovery), anaerobic TE 0.0, RPE 4/10, feel 50; Body Battery \u22125 (running power recorded, not used). Sensors: only the Wahoo trainer\u2019s fitness-equipment/power ANT+ entries are listed (same as Dec 18 and Dec 20); no HR strap, so HR is from the watch. Weather (Virginia Beach, actual, ~6 AM ET): about 41\u00b0F, feels like ~31\u00b0F, wind ~13 mph, dry \u2014 cool, not a heat factor. Garmin\u2019s run/walk detector tagged 1.92 mi / 27:54 as running (avg HR 136, ~14:31/mi) and 0.19 mi / 2:50 as walking (avg HR 113), so mostly a steady easy jog. The per-second details, splits and HR-zone endpoints returned 404 again today, so no mile splits or second-by-second trace.\nRun HR zones (Friel, LTHR 155): Z1 \u2264131, Z2 132\u2013139, Z3 140\u2013146, Z4 147\u2013154, Z5a 155+. Avg HR 134 is low Z2, 5 bpm under the \u2264139 easy cap; max 154 is the top of Z4. Exact Friel time-in-zone can\u2019t be computed without the per-second HR trace. Garmin\u2019s own zone buckets: 5:34 (19%) zone 1, 16:16 (55%) zone 2, 5:50 (20%) zone 3, 2:05 (7%) zone 4, 0:00 zone 5 \u2014 about 73% in Garmin zones 1\u20132 and about 27% in zones 3\u20134, so harder on HR than a typical easy run.\nProgress (outdoor VB easy runs, ~30 min bonus or similar pace/cadence): vs Sat Dec 12 extra easy morning run 0:30:43 / 2.12 mi @ 14:31/mi, HR 127/141, cadence 141 (closest match): 1 s longer, \u22120.01 mi, 3 s/mi slower, avg HR +7, max +13 (Dec 12 was 98% Garmin zones 1\u20132). vs Mon Dec 7 bonus jog after strength 0:31:45 / 2.13 mi @ 14:56/mi, HR 120/128, cadence 136: 1:01 shorter, \u22120.02 mi, 22 s/mi faster, avg HR +14, max +26. vs Sun Dec 20 long easy 1:08:39 / 4.67 mi @ 14:43/mi, HR 122/135, cadence 140: 37:55 shorter, \u22122.56 mi, 9 s/mi faster, avg HR +12, max +19. vs Fri Dec 18 easy 0:48:55 / 3.37 mi @ 14:32/mi, HR 146/161, cadence 140 (the wrist-HR one-off): 18:11 shorter, \u22121.26 mi, 2 s/mi slower, avg HR \u221212, max \u22127. vs Mon Dec 14 easy 0:44:26 / 3.03 mi @ 14:40/mi, HR 121/138, cadence 137: 13:42 shorter, \u22120.92 mi, 6 s/mi faster, avg HR +13, max +16. vs Fri Dec 11 easy 0:47:19 / 3.26 mi @ 14:31/mi, HR 122/141, cadence 139: 16:35 shorter, \u22121.15 mi, 3 s/mi slower, avg HR +12, max +13. Trend: pace (~14:34/mi) and cadence (140 spm) match the recent easy runs, but avg HR 134 sits 7\u201314 bpm above every easy run except the Dec 18 one-off, which averaged 122 or so (Dec 12 was 127). It is lower than Dec 18\u2019s 146, so Friday\u2019s pattern did not fully return, but HR ran warmer than the easy-run norm again today.",
+          "activityId": 25461525653,
+          "avgHr": 134,
+          "maxHr": 154,
+          "calories": 311
+        },
+        {
+          "sport": "Strength",
+          "activity": "Strength",
+          "minutes": 30.1,
+          "distanceMi": null,
+          "pace": null,
+          "startEt": "06:37",
+          "planned": true,
+          "completionPct": 100,
+          "notes": "Strength 6:37 AM ET (planned 5:30 slot), about 1 min after the bonus run ended; Garmin \u201cStrength\u201d, activity 25461835941; 0:30:06; avg/max HR 109/162 (min 67); 226 cal; Garmin TE 0.8 (Anaerobic Capacity), anaerobic TE 1.0; Body Battery \u22124; 100% of the planned 30 (30.1 min). Garmin logged 1 set and 11 reps; it often under-counts AA/core work, so that list isn\u2019t the full session. Garmin\u2019s own HR zone buckets: 2:34 (9%) zone 1, 20:15 (69%) zone 2, 6:05 (21%) zone 3, 0:13 (1%) zone 4, 0:09 (1%) zone 5 \u2014 mostly easy, with a brief spike to 162. vs Mon Dec 7 same 30-min AA strength 0:30:17, HR 97/129, 178 cal: 11 s shorter, avg HR +12, max +33, +48 cal. vs Mon Nov 30 same AA strength 0:30:21, HR 95/144, 173 cal: 15 s shorter, avg HR +14, max +18, +53 cal. Trend: same ~30-min session, but HR averaged 12\u201314 bpm higher than the last two Monday AA sessions, and the 162 max is the highest of the three \u2014 likely carried over from the run done right before it (Dec 7 and Nov 30 strength came first, before any run).",
+          "activityId": 25461835941,
+          "avgHr": 109,
+          "maxHr": 162,
+          "calories": 226
+        }
+      ]
     },
     {
       "date": "2026-12-22",
