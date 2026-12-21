@@ -14,7 +14,7 @@
     "overUnderTolerance": 50,
     "currentPhase": "Base 1",
     "timezone": "America/New_York",
-    "lastUpdated": "2026-12-20T18:09:06-05:00",
+    "lastUpdated": "2026-12-20T23:35:18-05:00",
     "sources": [
       "Garmin",
       "MyFitnessPal",
@@ -241,10 +241,10 @@
     "lastRefresh": {
       "routine": "Nightly MFP final numbers",
       "slot": "nightly",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "materialChange": true,
-      "notes": "Final (nightly MFP): 2155 vs exercise-adjusted 2926 (base 2360 + 566 exercise); -771 Under. P108/C216/F95.",
-      "iso": "2026-12-19T23:28:52-05:00"
+      "notes": "Final (nightly MFP): 2646 vs exercise-adjusted 3035 (base 2360 + 675 run); -389 Under. P68/C191/F101.",
+      "iso": "2026-12-20T23:35:18-05:00"
     },
     "poolSchedule": {
       "checked": "2026-12-14",
@@ -4277,14 +4277,14 @@
       "garminPace": "14:43/mi",
       "workoutStatus": "Completed",
       "workoutCompletionPct": 114,
-      "plannedCalories": null,
-      "mfpCalories": null,
-      "calorieDelta": null,
-      "overUnder": null,
-      "protein": null,
-      "carbs": null,
-      "fat": null,
-      "nutritionNotes": "Base 1 week 3 (Friel)",
+      "plannedCalories": 3035,
+      "mfpCalories": 2646,
+      "calorieDelta": -389,
+      "overUnder": "Under",
+      "protein": 68,
+      "carbs": 191,
+      "fat": 101,
+      "nutritionNotes": "Final (nightly MFP): 2646 vs exercise-adjusted 3035 (base 2360 + 675 run); -389 Under. P68/C191/F101. Protein 84 g short of the 152 goal; fat 1 g under the 102 goal; snacks empty; diary not marked complete. Lunch Cava Harissa chicken brown rice bowl (865 kcal) was logged with 0 carbs/fat/protein, so macros are understated. Base 1 week 3 (recovery week) (Friel).",
       "workoutNotes": "Planned: Run 60 min easy, 6:30\u20137:30 AM ET \u2014 Base 1 week 3 long run (recovery week) (Friel), easy conversational, stay low Z1\u2013Z2, HR \u2264139 (run LTHR 155; Z2 132\u2013139). Jon (Dec 20, 7:58 AM): \u201cRun is done.\u201d Outdoor Virginia Beach; 6:46 AM ET (planned 6:30 slot); Garmin \u201cVirginia Beach Running\u201d, activity 25453110051; GPS start/end recorded (flat, +11/\u221216 m), so pace is compared. Sensors: only the Wahoo trainer\u2019s fitness-equipment/power ANT+ entries are listed (same as Dec 18); no HR strap, so HR is from the watch. 1:08:39 (moving 1:08:38, no real stops) / 4.67 mi @ 14:43/mi; avg/max HR 122/135 (min 87); cadence 140 spm; 675 cal; Garmin TE 2.2 (Aerobic Base), anaerobic TE 0.0, RPE 4/10, feel 50; Body Battery \u22129 (running power recorded, not used). 114% of the planned 60 min (68.7 min) \u2014 8:39 longer than planned. Started at 6:46 rather than the planned 6:30; finished about 7:55 AM ET.\n\nEffort: Garmin\u2019s run/walk detector tagged 4.42 mi / 1:04:47 as running (avg HR 122, 14:40/mi) and 0.25 mi / 3:52 as walking (avg HR 118, 15:27/mi); cadence averaged 140 spm \u2014 a steady easy jog/shuffle, the same pattern as recent easy runs. The per-second details, splits and HR-zone endpoints returned 404 again today, so no mile splits or second-by-second trace.\n\nRun HR zones (Friel, LTHR 155): Z1 \u2264131, Z2 132\u2013139, Z3 140\u2013146, Z4 147\u2013154, Z5a 155+. Avg HR 122 is mid Z1, 17 bpm under the \u2264139 easy cap; max 135 is low Z2. Exact Friel time-in-zone can\u2019t be computed without the per-second HR trace. Garmin\u2019s own zone buckets: 67:38 (99.4%) zone 1, 0:24 (0.6%) zone 2, 0:00 zones 3\u20135 \u2014 essentially the whole run in Garmin zone 1, with HR never above 135.\n\nSensor/cadence check after Fri Dec 18 (avg HR 146 at 14:32/mi, likely wrist cadence lock; Jon also mentioned possible hydration and switching levothyroxine to bedtime dosing): today\u2019s cadence was the same 140 spm as Friday, but avg HR was 122 \u2014 18 below cadence instead of tracking it \u2014 and the same HR source read normally on Saturday\u2019s Rouvy ride (avg 119). Friday\u2019s high reading looks like a one-off, not a lasting shift.\n\nProgress (outdoor VB easy runs at a similar 14:20\u201314:45/mi jog): vs Sun Dec 13 long run 1:30:51 / 6.32 mi @ 14:23/mi, HR 122/133, cadence 141: 22:12 shorter, \u22121.65 mi, 20 s/mi slower, same avg HR 122, max +2 (Dec 13 was 99% Garmin zone 1). vs Sun Dec 6 long run 1:32:20 / 6.31 mi @ 14:38/mi, HR 120/143, cadence 139: 23:41 shorter, \u22121.64 mi, 5 s/mi slower, avg HR +2, max \u22128. vs Fri Dec 18 easy 0:48:55 / 3.37 mi @ 14:32/mi, HR 146/161, cadence 140: +19:44, +1.30 mi, 11 s/mi slower, avg HR \u221224, max \u221226. vs Mon Dec 14 easy jog 0:44:26 / 3.03 mi @ 14:40/mi, HR 121/138, cadence 137: +24:13, +1.64 mi, 3 s/mi slower, avg HR +1, max \u22123. vs Fri Dec 11 easy 0:47:19 / 3.26 mi @ 14:31/mi, HR 122/141, cadence 139: +21:20, +1.41 mi, 12 s/mi slower, same avg HR 122, max \u22126. Trend: at the same ~14:30\u201314:45/mi easy pace and ~140 spm, avg HR is back at 121\u2013122, in line with every easy run except Dec 18, and the max of 135 is among the lowest of these runs.\n\nRecovery-week wrap (Dec 14\u201320): all six planned sessions completed \u2014 333.9 min logged vs 295 planned training minutes (Mon 44.4, Wed 46.2, Thu 47.5, Fri 48.9, Sat 78.2, Sun 68.7). Only Friday\u2019s wrist HR ran high; Saturday\u2019s ride and today\u2019s run were both truly easy. Tomorrow (Mon Dec 21) starts Base 1 week 4 (load): Strength 30 min (Anatomical Adaptation) plus the Monday weigh-in.",
       "sessions": [
         {
