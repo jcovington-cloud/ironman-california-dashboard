@@ -14,7 +14,7 @@
     "overUnderTolerance": 50,
     "currentPhase": "Base 1",
     "timezone": "America/New_York",
-    "lastUpdated": "2026-12-22T07:08:09-05:00",
+    "lastUpdated": "2026-12-22T23:27:42-05:00",
     "sources": [
       "Garmin",
       "MyFitnessPal",
@@ -246,10 +246,10 @@
     "lastRefresh": {
       "routine": "Nightly MFP final numbers",
       "slot": "nightly",
-      "date": "2026-12-20",
+      "date": "2026-12-22",
       "materialChange": true,
-      "notes": "Final (nightly MFP): 2646 vs exercise-adjusted 3035 (base 2360 + 675 run); -389 Under. P68/C191/F101.",
-      "iso": "2026-12-20T23:35:18-05:00"
+      "notes": "Final (nightly MFP): 2639 vs exercise-adjusted 3082 (base 2360 + 722 run); -443 Under. P113/C288/F115.",
+      "iso": "2026-12-22T23:27:42-05:00"
     },
     "poolSchedule": {
       "checked": "2026-12-21",
@@ -4375,14 +4375,14 @@
       "garminPace": "13:04/mi",
       "workoutStatus": "Completed",
       "workoutCompletionPct": 101,
-      "plannedCalories": null,
-      "mfpCalories": null,
-      "calorieDelta": null,
-      "overUnder": null,
-      "protein": null,
-      "carbs": null,
-      "fat": null,
-      "nutritionNotes": "Base 1 week 4 (load) (Friel)",
+      "plannedCalories": 3082,
+      "mfpCalories": 2639,
+      "calorieDelta": -443,
+      "overUnder": "Under",
+      "protein": 113,
+      "carbs": 288,
+      "fat": 115,
+      "nutritionNotes": "Final (nightly MFP): 2639 vs exercise-adjusted 3082 (base 2360 + 722 run); -443 Under. P113/C288/F115. Protein 41 g short of the 154 goal; fat 12 g over the 103 goal; snacks empty; diary not marked complete. Base 1 week 4 (load) (Friel).",
       "workoutNotes": "Planned: Run 60 min Z2, 5:30\u20136:30 AM ET \u2014 Base 1 week 4 (load) (Friel), aerobic endurance, Zone 2 by HR zones set from Dec 1/5 tests (run LTHR 155; Z2 132\u2013139). Jon (Dec 22, 7:06 AM): \u201cRun is done.\u201d Outdoor Virginia Beach; 6:02 AM ET (planned 5:30 slot); Garmin \u201cVirginia Beach Running\u201d, activity 25472132252; GPS start/end recorded (flat, +7/\u221213 m), so pace is compared. Sensors: only the trainer\u2019s fitness-equipment ANT+ entry is listed (same pattern as recent runs); no HR strap, so HR is from the watch. 1:00:51 (moving 1:00:50, no real stops) / 4.66 mi @ 13:04/mi; avg/max HR 139/161 (min 90); cadence 155 spm; 722 cal; Garmin TE 2.9 (Aerobic Base), anaerobic TE 0.0, RPE 6/10, feel 75 (Strong); Garmin intensity minutes 5 moderate / 55 vigorous; Body Battery \u221211 (running power recorded, not used). 101% of the planned 60 min (60.8 min) \u2014 51 s longer than planned. Started at 6:02 rather than the planned 5:30; finished about 7:03 AM ET. Weather (Virginia Beach/Norfolk station observations, ~6 AM ET): about 48\u00b0F, clear, wind ~13 mph, dry \u2014 mild, not a heat factor.\n\nEffort: Garmin\u2019s run/walk detector tagged 4.62 mi / 1:00:17 as running (avg HR 139, ~13:03/mi) and only 0.04 mi / 0:34 as walking (avg HR 130); cadence averaged 155 spm. This was a steady, quicker run \u2014 not the ~140 spm, ~14:30/mi easy jog/shuffle of the recent easy runs. The per-second details, splits and HR-zone endpoints returned 404 again today, so no mile splits or second-by-second trace.\n\nRun HR zones (Friel, LTHR 155): Z1 \u2264131, Z2 132\u2013139, Z3 140\u2013146, Z4 147\u2013154, Z5a 155+. Avg HR 139 sits right at the top of Z2; max 161 is Z5a. Exact Friel time-in-zone can\u2019t be computed without the per-second HR trace. Garmin\u2019s own zone buckets (close to, but not exactly, the Friel zones): 8:47 (15%) zone 1, 24:01 (40%) zone 2, 10:21 (17%) zone 3, 10:52 (18%) zone 4, 6:11 (10%) zone 5 \u2014 about 54% in Garmin zones 1\u20132 and about 46% in zones 3\u20135, so the average landed on target but a good share of the run drifted above Z2.\n\nProgress \u2014 closest match, same planned \u201cRun 60 min Z2\u201d, same 4.66 mi: vs Tue Dec 8 1:00:29 @ 12:59/mi, HR 144/158, cadence 166, 725 cal: +22 s, same distance, 5 s/mi slower, avg HR \u22125, max +3, cadence \u221211. Dec 8 had 64% of its time in Garmin zone 4 and only ~25% in zones 1\u20132; today had ~54% in zones 1\u20132 and 18% in zone 4. So at essentially the same pace and distance, HR averaged 5 bpm lower and spent much more time in the easier zones \u2014 a better-controlled Z2 session than Dec 8.\n\nProgress vs recent easy runs (outdoor VB, ~14:30\u201314:45/mi, ~140 spm): vs Sun Dec 20 long easy 1:08:39 / 4.67 mi @ 14:43/mi, HR 122/135, cadence 140: 7:48 shorter, \u22120.01 mi, 1:39/mi faster, avg HR +17, max +26. vs Mon Dec 21 bonus easy 0:30:44 / 2.11 mi @ 14:34/mi, HR 134/154, cadence 140: 30:07 longer, +2.55 mi, 1:30/mi faster, avg HR +5, max +7. vs Fri Dec 18 easy 0:48:55 / 3.37 mi @ 14:32/mi, HR 146/161, cadence 140 (the hot-HR day): 11:56 longer, +1.29 mi, 1:28/mi faster, avg HR \u22127, same max 161. vs Mon Dec 14 easy 0:44:26 / 3.03 mi @ 14:40/mi, HR 121/138: avg HR +18 at a 1:36/mi faster pace. vs Fri Dec 11 easy 0:47:19 / 3.26 mi @ 14:31/mi, HR 122/141: avg HR +17 at a 1:27/mi faster pace. vs Sat Dec 12 easy 0:30:43 / 2.12 mi @ 14:31/mi, HR 127/141: avg HR +12 at a 1:27/mi faster pace.\n\nTrend: today was run about 1.5 min/mi faster with ~15 spm higher cadence than the recent easy jogs, so a higher HR is expected and does not repeat the Dec 18 / Dec 21 pattern of elevated HR at easy pace. Avg HR 139 is on the Z2 ceiling, 5 bpm below the last comparable 60-min Z2 run (Dec 8, 144), with much more time in Garmin zones 1\u20132. Yesterday\u2019s elevated easy-run HR (134) did not carry into a hot reading relative to today\u2019s quicker effort.",
       "sessions": [
         {
