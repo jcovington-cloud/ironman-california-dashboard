@@ -14,7 +14,7 @@
     "overUnderTolerance": 50,
     "currentPhase": "Base 1",
     "timezone": "America/New_York",
-    "lastUpdated": "2026-12-24T07:14:14-05:00",
+    "lastUpdated": "2026-12-24T23:28:05-05:00",
     "sources": [
       "Garmin",
       "MyFitnessPal",
@@ -246,10 +246,9 @@
     "lastRefresh": {
       "routine": "Nightly MFP final numbers",
       "slot": "nightly",
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "materialChange": true,
-      "notes": "Final (nightly MFP): 2639 vs exercise-adjusted 3082 (base 2360 + 722 run); -443 Under. P113/C288/F115.",
-      "iso": "2026-12-22T23:27:42-05:00"
+      "notes": "Final (nightly MFP): 2136 vs exercise-adjusted 3060 (base 2360 + 700 exercise: 531 running + 169 strength); -924 Under. P106/C188/F108."
     },
     "poolSchedule": {
       "checked": "2026-12-21",
@@ -4454,14 +4453,14 @@
       "garminPace": "13:12/mi",
       "workoutStatus": "Completed",
       "workoutCompletionPct": 101,
-      "plannedCalories": null,
-      "mfpCalories": null,
-      "calorieDelta": null,
-      "overUnder": null,
-      "protein": null,
-      "carbs": null,
-      "fat": null,
-      "nutritionNotes": "Base 1 week 4 (load) (Friel)",
+      "plannedCalories": 3060,
+      "mfpCalories": 2136,
+      "calorieDelta": -924,
+      "overUnder": "Under",
+      "protein": 106,
+      "carbs": 188,
+      "fat": 108,
+      "nutritionNotes": "Final (nightly MFP): 2136 vs exercise-adjusted 3060 (base 2360 + 700 exercise: 531 running + 169 strength); -924 Under. P106/C188/F108. Protein 47 g short of the 153 goal; fat 6 g over the 102 goal; snacks empty; diary not marked complete. Base 1 week 4 (load) (Friel).",
       "workoutNotes": "Two sessions: planned 45 min easy run + 6 x 20s strides, then 15 min strength/core. Base 1 week 4 (load) (Friel) \u2014 Christmas Eve. Jon (Dec 24, 7:10 AM): \u201cWorkouts are. Done.\u201d Total 1:00:19 (60.4 min), 101% of the planned 60.\nRun 6:07 AM ET (planned 5:30 slot); Garmin \u201cVirginia Beach - 36' - 6x30\" strides\u201d, activity 25492684338; outdoor Virginia Beach, GPS on every sample (Garmin elevation +65/\u221261 m), so pace is compared. 0:45:10 (moving 0:45:09) / 3.42 mi @ 13:12/mi; avg/max HR 136/162 (min 90); cadence 148 spm; 531 cal; Garmin TE 2.7 (Aerobic Base), anaerobic TE 1.7, RPE 6/10, feel 50; Body Battery \u22126 (running power recorded, not used). Sensors listed only the Wahoo trainer\u2019s fitness-equipment/power ANT+ entries; no HR strap, so HR is from the watch. 100% of the planned 45-min run. Weather (Virginia Beach, actual, ~6\u20137 AM ET, NWS Norfolk): about 68\u201370\u00b0F, heavy rain and fog, humidity ~93%, south wind ~14\u201318 mph \u2014 warm, wet and muggy for late December, which can nudge HR up a little.\n\nStructure (FIT laps from the original file download): 15:00 warm-up / 1.04 mi @ 14:28/mi, avg HR 120 / max 130 (Z1). Then 6 \u00d7 30s strides with 3:00 recoveries (watch workout named 6x30\"; plan was 6 \u00d7 20s). Stride paces 8:16, 8:09, 8:41, 8:03, 8:17, 7:54 (cadence ~189\u2013193 spm confirms real strides). Stride HR avg/max: 143/155, 132/139, 150/156, 146/156, 146/155, 147/157. Recoveries: 5 laps, 15:00 total / 1.10 mi @ 13:37/mi, avg HR 144 (Z3), max 161. Cool-down 12:10 / 0.92 mi @ 13:16/mi, avg HR 142 / max 162 \u2014 the session max of 162 came in the cool-down, the same late-peak pattern as Nov 26, Dec 3 and Dec 17. Garmin\u2019s run/walk detector tagged 3.11 mi / 40:29 as running (avg HR 138) and 0.31 mi / 4:41 as walking (avg HR 116).\n\nHR check: the per-second FIT trace has no sudden jumps of 15 bpm or more. HR rose and fell gradually with the strides, and the 162 max is a gradual late peak in the cool-down, not a wrist-sensor spike.\n\nRun HR zones (Friel, LTHR 155): Z1 \u2264131, Z2 132\u2013139, Z3 140\u2013146, Z4 147\u2013154, Z5a 155+. From the per-second trace: Z1 15:17 (34%), Z2 11:57 (26%), Z3 7:36 (17%), Z4 6:55 (15%), Z5a 3:26 (8%) \u2014 about 60% Z1\u2013Z2. Overall avg HR 136 is low Z2, 3 bpm under the \u2264139 easy cap. Most of the time above Z2 came from the strides and the HR lag in the recoveries and cool-down; the warm-up averaged 120, solidly Z1.\n\nProgress (same watch workout \u201c36' - 6x30\" strides\u201d): vs Thu Dec 10, same planned 45 min easy + strides + strength (load week) 0:45:04 / 3.44 mi @ 13:07/mi, HR 140/167, cadence 149, 526 cal (closest match): +6 s, \u22120.02 mi, 5 s/mi slower, avg HR \u22124, max \u22125, +5 cal. Dec 10 warm-up averaged HR 126 vs today\u2019s 120; Dec 10 averaged the bottom of Z3 and was flagged for high HR, while today averaged low Z2 with less time in Z5 (8% vs 15%). Stride paces today 7:54\u20138:41 vs Dec 10\u2019s 7:35\u20138:31. vs Thu Dec 17, same session type but recovery-week length 0:32:18 / 2.44 mi @ 13:13/mi, HR 130/161, cadence 149, 373 cal: +12:52 (Dec 17 ended after 5 strides with no cool-down), +0.98 mi, 1 s/mi slower, avg HR +6, max +1. Pace is essentially identical; Dec 17 averaged the top of Z1 (54% Z1) because it was mostly warm-up plus strides, while today\u2019s longer stride-and-cool-down portion pulls the average into low Z2. Warm-up HR 120 vs Dec 17\u2019s 118 \u2014 both easy. vs Thu Dec 3, same planned session, recorded as treadmill (no GPS) 0:45:23 / 3.22 mi, HR 130/160: 13 s shorter, avg HR +6, max +2 (pace not compared). vs Fri Nov 20 outdoor 0:44:30 / 3.42 mi @ 13:00/mi, HR 131/160: +40 s, same 3.42 mi, 12 s/mi slower, avg HR +5, max +2. vs recent runs without strides: Sun Dec 20 long easy 1:08:39 / 4.67 mi @ 14:43/mi, HR 122/135; Mon Dec 21 bonus easy 0:30:44 / 2.11 mi @ 14:34/mi, HR 134/154; Tue Dec 22 Z2 1:00:51 / 4.66 mi @ 13:04/mi, HR 139/161. Today\u2019s overall 13:12/mi includes the strides, and avg HR 136 sits 2 above Dec 21 and 3 below Dec 22.\n\nTrend: the easy running stayed easy (warm-up HR 120), overall pace matched Dec 17 almost exactly (13:12 vs 13:13/mi), and avg HR 136 is 4 bpm below the last full-length version of this workout (Dec 10, 140), despite a warm, rainy, humid morning. The strides were controlled and finished quickest at 7:54.\n\nStrength/core 6:53 AM ET; Garmin \u201cStrength\u201d, activity 25492877157; 0:15:09; avg/max HR 125/154 (min 111); 169 cal; Garmin TE 1.4, anaerobic TE 0.9; Body Battery \u22121; 101% of the planned 15. Garmin logged 1 set / 15 reps; it often under-counts core work, so that isn\u2019t the full session. FIT check: HR stayed about 117\u2013129 for the first ~14 minutes, then rose smoothly from 120 to 154 over about 8 seconds near 14:19 and eased back to 124 by the end \u2014 a gradual, effort-shaped rise, not a sudden sensor jump, so the 154 max stands. vs Thu Dec 17 strength after strides 0:15:13, HR 119/140, 152 cal: \u22124 s, avg HR +6, max +14, +17 cal. vs Thu Dec 10 0:15:07, HR 128/145, 177 cal: +2 s, avg HR \u22123, max +9, \u22128 cal. vs Thu Dec 3 0:15:21, HR 113/134, 132 cal: \u221212 s, avg HR +12, max +20, +37 cal. vs Mon Dec 21 30-min AA strength 0:30:06, HR 109/162, 226 cal (different length, loose comparison only): avg HR +16, max \u22128.\n\nLoad-week note: both pieces were done at the planned length, and the run\u2019s HR was better controlled than on Dec 10. Tomorrow (Fri Dec 25, Christmas): easy 30 min run, conversational Z1\u2013Z2, HR \u2264139. If any unusual fatigue, chest discomfort, dizziness, or soreness shows up, check in with your doctor.",
       "sessions": [
         {
