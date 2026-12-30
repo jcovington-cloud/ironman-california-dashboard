@@ -14,7 +14,7 @@
     "overUnderTolerance": 50,
     "currentPhase": "Base 1",
     "timezone": "America/New_York",
-    "lastUpdated": "2026-12-29T23:34:40-05:00",
+    "lastUpdated": "2026-12-30T06:16:40-05:00",
     "sources": [
       "Garmin",
       "MyFitnessPal",
@@ -4714,9 +4714,9 @@
     {
       "date": "2026-12-30",
       "day": "Wed",
-      "plannedSession": "Bike 70 min Z2 + spin-ups",
-      "plannedMinutes": 70,
-      "plannedSport": "Bike",
+      "plannedSession": "Run 30 min easy",
+      "plannedMinutes": 30,
+      "plannedSport": "Run",
       "garminActivity": null,
       "garminMinutes": null,
       "garminDistance": null,
@@ -4731,7 +4731,7 @@
       "carbs": null,
       "fat": null,
       "nutritionNotes": "Base 1 week 5 (load) (Friel)",
-      "workoutNotes": "5:30 AM ET \u00b7 Base 1 week 5 (load) \u2014 aerobic endurance + pedaling skill (Rouvy/Kickr): 4 x 1-min high-cadence spin-ups (easy gear, smooth), full recoveries. Z2 115\u2013127 bpm. Zone 2 by HR zones set from Dec 1/5 tests.",
+      "workoutNotes": "5:30 AM ET \u00b7 Base 1 week 5 (load) \u2014 easy shakeout, Z1\u2013Z2, HR at or under 139. Walk if needed.\n\nSwapped with Wed Dec 30/Fri Jan 1 at Jon's request (Dec 30)",
       "sessions": []
     },
     {
@@ -4760,9 +4760,9 @@
     {
       "date": "2027-01-01",
       "day": "Fri",
-      "plannedSession": "Run 30 min easy",
-      "plannedMinutes": 30,
-      "plannedSport": "Run",
+      "plannedSession": "Bike 70 min Z2 + spin-ups",
+      "plannedMinutes": 70,
+      "plannedSport": "Bike",
       "garminActivity": null,
       "garminMinutes": null,
       "garminDistance": null,
@@ -4777,7 +4777,7 @@
       "carbs": null,
       "fat": null,
       "nutritionNotes": "Base 1 week 5 (load) (Friel)",
-      "workoutNotes": "6:00 AM ET \u00b7 Base 1 week 5 (load) \u2014 easy shakeout, Z1\u2013Z2, HR at or under 139. Walk if needed.",
+      "workoutNotes": "6:00 AM ET \u00b7 Base 1 week 5 (load) \u2014 aerobic endurance + pedaling skill (Rouvy/Kickr): 4 x 1-min high-cadence spin-ups (easy gear, smooth), full recoveries. Z2 115\u2013127 bpm. Zone 2 by HR zones set from Dec 1/5 tests.\n\nSwapped with Wed Dec 30/Fri Jan 1 at Jon's request (Dec 30)",
       "sessions": []
     },
     {
